@@ -1,22 +1,22 @@
 """
-Image Metadata Scanner and Duplicate Analyzer.
+Image Metadata Scanner and Visual Duplicate Analyzer.
 
 This script scans a directory for image files, extracts metadata from their
-folder structure, calculates SHA-256 content hashes, and generates a business
-insight report.
+folder structure, calculates a PERCEPTUAL (Visual) hash to detect duplicates
+even if metadata or compression differs, and generates a business insight report.
 
 Key Features:
-- metadata extraction based on folder hierarchy (Period/Category/Company/Brand/etc.)
+- Visual Hashing (dHash): Detects duplicates even if EXIF data is missing or file format changes.
+- Metadata extraction based on folder hierarchy (Period/Category/Company/Brand/etc.)
 - Smart root detection for date-based folders (e.g., '2025-11').
-- Duplicate detection across different brands.
 - Auditor performance tracking (unique uploads).
+- Cross-Brand misuse detection.
 
 Usage:
     python scanner.py "/path/to/root" --output report.json
 """
 
 import argparse
-import hashlib
 import json
 import os
 import re
@@ -25,6 +25,14 @@ from collections import defaultdict
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Dict, List, Optional
+
+# Pillow is required for visual analysis
+try:
+    from PIL import Image
+except ImportError:
+    print("Error: This script requires Pillow. Please run 'pip install Pillow'")
+    exit(1)
+
 
 # ==========================================
 # 1. DATA MODELS
@@ -45,10 +53,10 @@ class ImageRecord:
         brand (Optional[str]): The specific brand name.
         region (Optional[str]): The geographical region.
         field_auditor (Optional[str]): The name/ID of the auditor.
-        file_hash (Optional[str]): The SHA-256 content hash of the file.
+        file_hash (Optional[str]): The visual hash of the file content.
     """
 
-    full_path: Path
+    full_path: str
     filename: str
     period: Optional[str] = None
     category: Optional[str] = None
@@ -64,27 +72,55 @@ class ImageRecord:
 # ==========================================
 
 
-def get_file_hash(filepath: Path, block_size: int = 65536) -> Optional[str]:
+def get_visual_hash(filepath: Path) -> Optional[str]:
     """
-    Calculates the SHA-256 hash of a file's content.
+    Generates a 'Difference Hash' (dHash) for an image.
+
+    This hash works by analyzing the gradient (change in brightness) between
+    adjacent pixels. It is robust to:
+    - Metadata changes (EXIF stripping)
+    - Format conversion (PNG -> JPG)
+    - Slight compression artifacts / re-saving
 
     Args:
-        filepath (Path): The path to the file to hash.
-        block_size (int): The size of chunks to read (default 64KB).
+        filepath (Path): The path to the image file.
 
     Returns:
-        Optional[str]: The hexadecimal hash string, or None if the file could not be read.
+        Optional[str]: A hexadecimal string representing the visual structure,
+                       or None if the file could not be processed.
     """
-    hasher = hashlib.sha256()
     try:
-        with open(filepath, "rb") as f:
-            # Read file in chunks to avoid memory issues with large files
-            buf = f.read(block_size)
-            while len(buf) > 0:
-                hasher.update(buf)
-                buf = f.read(block_size)
-        return hasher.hexdigest()
-    except (OSError, IOError):
+        with Image.open(filepath) as img:
+            # 1. Convert to Grayscale (removes color differences)
+            img = img.convert("L")
+
+            # 2. Resize to 9x8.
+            # We need 8 rows, and 9 columns to create 8 horizontal differences per row.
+            # LANCZOS filter used for high-quality downsampling.
+            img = img.resize((9, 8), Image.Resampling.LANCZOS)
+
+            # 3. Get pixel data
+            pixels = list(img.getdata())
+
+            # 4. Calculate the difference (The "Gradient")
+            diff_bits = ""
+            for row in range(8):
+                for col in range(8):
+                    # Calculate index in the 1D list of pixels
+                    left_idx = row * 9 + col
+                    # Compare pixel to its neighbor on the right
+                    # If left is brighter, record 1, else 0
+                    if pixels[left_idx] > pixels[left_idx + 1]:
+                        diff_bits += "1"
+                    else:
+                        diff_bits += "0"
+
+            # 5. Convert binary string to Hexadecimal for compact storage
+            decimal_value = int(diff_bits, 2)
+            return hex(decimal_value)[2:]  # Strip the '0x' prefix
+
+    except Exception:
+        # Returns None if file is corrupted, not an image, or unreadable
         return None
 
 
@@ -117,7 +153,7 @@ def parse_image_path(full_path: Path, root_path: Path) -> Optional[ImageRecord]:
             return None
 
         return ImageRecord(
-            full_path=full_path,
+            full_path=str(full_path),
             filename=filename,
             period=get_seg(0),
             category=get_seg(1),
@@ -147,10 +183,10 @@ def scan_directory(root_path_str: str) -> List[ImageRecord]:
     """
     root_path = Path(root_path_str).resolve()
     records: List[ImageRecord] = []
-    skipped_files: List[Dict[str, str]] = []
 
     # Supported image extensions (case-insensitive check used later)
-    image_extensions = {".png", ".jpg", ".jpeg", ".bmp", ".gif", ".tiff"}
+    # Added .webp as modern cameras/phones often use it
+    image_extensions = {".png", ".jpg", ".jpeg", ".bmp", ".gif", ".tiff", ".webp"}
 
     # --- Smart Root Adjustment ---
     # Regex checks for YYYY-MM format
@@ -169,27 +205,14 @@ def scan_directory(root_path_str: str) -> List[ImageRecord]:
             record = parse_image_path(full_path, parsing_base)
 
             if record:
-                # Calculate hash for duplicate detection
-                file_hash = get_file_hash(full_path)
-                if file_hash:
-                    record.file_hash = file_hash
-                    records.append(record)
-                else:
-                    skipped_files.append(
-                        {
-                            "path": str(full_path),
-                            "reason": "Failed to hash (read error)",
-                        }
-                    )
-            else:
-                skipped_files.append(
-                    {
-                        "path": str(full_path),
-                        "reason": "Path did not match expected structure",
-                    }
-                )
+                # Calculate VISUAL hash for duplicate detection
+                record.file_hash = get_visual_hash(full_path)
 
-    return records, skipped_files
+                # Only keep records where we successfully extracted a visual hash
+                if record.file_hash:
+                    records.append(record)
+
+    return records
 
 
 # ==========================================
@@ -258,7 +281,7 @@ def generate_business_insights(records: List[ImageRecord]) -> Dict:
                     "brands_involved": list(data["brands"]),
                     "files": [
                         {
-                            "path": str(r.full_path),  # Convert Path to string for JSON
+                            "path": r.full_path,
                             "company": r.company,  # Included for fuller context
                             "brand": r.brand,
                             "auditor": r.field_auditor,
@@ -283,7 +306,7 @@ def main():
     Orchestrates the workflow:
     1. Parse command line arguments.
     2. Validate target directory.
-    3. Scan directory and parse metadata.
+    3. Scan directory, parse metadata, and hash images.
     4. Generate business insights.
     5. Output results to JSON (console or file).
     """
@@ -319,7 +342,7 @@ def main():
     start_time = time.time()
 
     # 1. Scan & Parse
-    all_records, skipped_files = scan_directory(target_path)
+    all_records = scan_directory(target_path)
 
     # 2. Analyze
     print(f"Processed {len(all_records)} images. Generating insights...")
@@ -335,7 +358,6 @@ def main():
             "target_path": os.path.abspath(target_path),
             "duration_seconds": round(duration, 2),
             "total_images_found": len(all_records),
-            "skipped_files": skipped_files,
         },
         "business_insights": business_insights,
     }
