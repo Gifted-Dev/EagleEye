@@ -24,14 +24,15 @@ import time
 from collections import defaultdict
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Dict, List, Optional
+from typing import Dict, List, Optional, Tuple
 
 # Pillow is required for visual analysis
 try:
     from PIL import Image
 except ImportError:
-    print("Error: This script requires Pillow. Please run 'pip install Pillow'")
-    exit(1)
+    raise ImportError(
+        "The 'Pillow' library is required but not found. Please install it."
+    )
 
 
 # ==========================================
@@ -167,7 +168,9 @@ def parse_image_path(full_path: Path, root_path: Path) -> Optional[ImageRecord]:
         return None
 
 
-def scan_directory(root_path_str: str) -> List[ImageRecord]:
+def scan_directory(
+    root_path_str: str,
+) -> Tuple[List[ImageRecord], List[Dict[str, str]]]:
     """
     Recursively scans a directory for images and builds a list of records.
 
@@ -179,10 +182,11 @@ def scan_directory(root_path_str: str) -> List[ImageRecord]:
         root_path_str (str): The directory path to scan.
 
     Returns:
-        List[ImageRecord]: A list of all valid image records found.
+        Tuple[List[ImageRecord], List[Dict[str, str]]]: Valid records and skipped files info.
     """
     root_path = Path(root_path_str).resolve()
     records: List[ImageRecord] = []
+    skipped_files: List[Dict[str, str]] = []
 
     # Supported image extensions (case-insensitive check used later)
     # Added .webp as modern cameras/phones often use it
@@ -211,8 +215,22 @@ def scan_directory(root_path_str: str) -> List[ImageRecord]:
                 # Only keep records where we successfully extracted a visual hash
                 if record.file_hash:
                     records.append(record)
+                else:
+                    skipped_files.append(
+                        {
+                            "path": str(full_path),
+                            "reason": "Visual hashing failed (corrupt or unsupported image)",
+                        }
+                    )
+            else:
+                skipped_files.append(
+                    {
+                        "path": str(full_path),
+                        "reason": "Path parsing failed (structure mismatch)",
+                    }
+                )
 
-    return records
+    return records, skipped_files
 
 
 # ==========================================
@@ -342,7 +360,7 @@ def main():
     start_time = time.time()
 
     # 1. Scan & Parse
-    all_records = scan_directory(target_path)
+    all_records, skipped_files = scan_directory(target_path)
 
     # 2. Analyze
     print(f"Processed {len(all_records)} images. Generating insights...")
@@ -358,6 +376,7 @@ def main():
             "target_path": os.path.abspath(target_path),
             "duration_seconds": round(duration, 2),
             "total_images_found": len(all_records),
+            "skipped_files": skipped_files,
         },
         "business_insights": business_insights,
     }
