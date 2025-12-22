@@ -1,10 +1,9 @@
 {
     "metadata": {
-        "timestamp": "2025-12-18 11:54:02",
+        "timestamp": "2025-12-18 19:52:40",
         "target_path": "C:\\Users\\DELL\\Documents\\EMMANUEL POPOOLA\\2025-11",
-        "duration_seconds": 12.13,
-        "total_images_found": 4285,
-        "skipped_files": []
+        "duration_seconds": 168.39,
+        "total_images_found": 4285
     },
     "business_insights": {
         "auditor_stats": {
@@ -59,7 +58,7 @@
         },
         "cross_brand_duplicates": [
             {
-                "hash": "599ce3bcdc1ebc69d2c452915150e8b73f61d8b7208962b561dca787fb29da93",
+                "hash": "70617174f4f0545",
                 "brands_involved": [
                     "Air Peace",
                     "Royal Motorcycle"
@@ -80,10 +79,10 @@
                 ]
             },
             {
-                "hash": "5b59dfa8e78dfab23329aee471d43f17d51304624783669d64201c0ca21d6425",
+                "hash": "dffb6a1d65658381",
                 "brands_involved": [
-                    "Germol",
-                    "Lube Engine Oil"
+                    "Lube Engine Oil",
+                    "Germol"
                 ],
                 "files": [
                     {
@@ -101,7 +100,7 @@
                 ]
             },
             {
-                "hash": "402e27ae4f52a4450b9c8d04b90ad8566bbaa6eb1ce31c68ab7b45d996cb123f",
+                "hash": "9315e7c7068f15b6",
                 "brands_involved": [
                     "Germol",
                     "Geisha"
@@ -122,7 +121,7 @@
                 ]
             },
             {
-                "hash": "90a54fa7138b566650348f3eafcf2ae8721a547bef10f41e3e46f8ab9bd55356",
+                "hash": "754359f27a3f0e37",
                 "brands_involved": [
                     "Hypo Toilet Cleaner",
                     "Vietnam Hair Supplier"
@@ -143,10 +142,10 @@
                 ]
             },
             {
-                "hash": "ed18813fd910234a4f97fe85abe680317cdad607ad61b45415b214278f1f5902",
+                "hash": "8945420a4a8a0519",
                 "brands_involved": [
-                    "Polygel dual",
-                    "Austone Tires"
+                    "Austone Tires",
+                    "Polygel dual"
                 ],
                 "files": [
                     {
@@ -164,11 +163,11 @@
                 ]
             },
             {
-                "hash": "5c5aabb9d4dce64b1b516f3ac8792f4c53c41d0a01948140fdf8bd330d67f025",
+                "hash": "4363a5292b69ecc3",
                 "brands_involved": [
-                    "Home appliances",
                     "Lifemate Furniture",
-                    "Austone Tires"
+                    "Austone Tires",
+                    "Home appliances"
                 ],
                 "files": [
                     {
@@ -192,11 +191,11 @@
                 ]
             },
             {
-                "hash": "285f443b0a42b2b863aa06f4d80f138a013e190b0e97d58ffe97ca995bf5cd99",
+                "hash": "383050b4e942062e",
                 "brands_involved": [
+                    "Indomie Noodles",
                     "Glamstar",
-                    "Electric Bike",
-                    "Indomie Noodles"
+                    "Electric Bike"
                 ],
                 "files": [
                     {
@@ -220,7 +219,7 @@
                 ]
             },
             {
-                "hash": "770d82dcfbe6e0967797c5b51a18b6f57f7dafe7eb0d186b2b0330ad6431263c",
+                "hash": "4f1fb5a3099cb1d",
                 "brands_involved": [
                     "Perfume",
                     "Automobile"
@@ -247,7 +246,7 @@
                 ]
             },
             {
-                "hash": "984c52f8b8e283b416ce86adc365fabea1f778f7abb4697fb926a4d51ff7d623",
+                "hash": "fd783831a1f8f8e4",
                 "brands_involved": [
                     "University",
                     "CNG"
@@ -268,7 +267,7 @@
                 ]
             },
             {
-                "hash": "7202b07a2ba5e2332308223eccb0d3955996db6e68a64dbbd04bc7654d267505",
+                "hash": "79763626e671f060",
                 "brands_involved": [
                     "Amatem Soft Gel",
                     "CNG"
@@ -289,10 +288,10 @@
                 ]
             },
             {
-                "hash": "255d894effdf0cd82a27a111a336e8980a1d7cff04414371729782c549a494b4",
+                "hash": "6ce42d0d36f2f1f0",
                 "brands_involved": [
-                    "Jumbo Juice",
-                    "Linglong Tire"
+                    "Linglong Tire",
+                    "Jumbo Juice"
                 ],
                 "files": [
                     {
@@ -310,7 +309,7 @@
                 ]
             },
             {
-                "hash": "8b562d13245676b306bfb38b4489778d0e7278c31b786be0b00785157bdf395f",
+                "hash": "d9f9e8269804fefc",
                 "brands_involved": [
                     "Linglong Tire",
                     "Covenant Nation"
@@ -337,11 +336,11 @@
                 ]
             },
             {
-                "hash": "a6e829e1930e4795f8612e109cd90c98f6a307c940d242849178dd6369a9fa95",
+                "hash": "e0700184ca4870e0",
                 "brands_involved": [
                     "Ornate Tyre",
-                    "Glamstar",
-                    "Telecom"
+                    "Telecom",
+                    "Glamstar"
                 ],
                 "files": [
                     {
@@ -371,11 +370,11 @@
                 ]
             },
             {
-                "hash": "05d27e4c9d5dbf6f25c6c66575b40d1351a0dc6f8d83a39e8f191efabe41cedd",
+                "hash": "107cec4c0a38c000",
                 "brands_involved": [
                     "Aby Lubricant And Oil",
-                    "Camee",
-                    "Zyno C. Collins Ltd"
+                    "Zyno C. Collins Ltd",
+                    "Camee"
                 ],
                 "files": [
                     {
@@ -399,10 +398,10 @@
                 ]
             },
             {
-                "hash": "877c89929bc905b2dec5d73ee86ed6a8ecb707313da173d932bc32ebde10c531",
+                "hash": "16401051c5a6171e",
                 "brands_involved": [
-                    "Alpha Morgan Bank",
-                    "Cdk Tiles"
+                    "Cdk Tiles",
+                    "Alpha Morgan Bank"
                 ],
                 "files": [
                     {
@@ -420,7 +419,7 @@
                 ]
             },
             {
-                "hash": "2959781302f88a40d867ede9db44c3c36000d0a165399907a8b0cb7de772bce4",
+                "hash": "3f7fefce07039b19",
                 "brands_involved": [
                     "Parallex Bank",
                     "Airtel"
@@ -441,11 +440,11 @@
                 ]
             },
             {
-                "hash": "6386235d59d1a8726130a55e6222c5a90586d3386b95827f5ddfa0098fcdeef5",
+                "hash": "39116567ddecc400",
                 "brands_involved": [
                     "Parallex Bank",
-                    "Choose God",
-                    "Lg"
+                    "Lg",
+                    "Choose God"
                 ],
                 "files": [
                     {
@@ -469,7 +468,7 @@
                 ]
             },
             {
-                "hash": "82833c792677aa0e7246471529f25bb643d7cf99e2c0dfee0c1a05d6b44869f6",
+                "hash": "7f7fb7870be4038f",
                 "brands_involved": [
                     "Apc",
                     "Castle Lite"
@@ -490,10 +489,10 @@
                 ]
             },
             {
-                "hash": "9eafe0365d79b48cadbee74dc8d0bc2154d92c1eb4b53ea8fb71f9716f814814",
+                "hash": "ef3ff7f79f8b5305",
                 "brands_involved": [
-                    "Star",
                     "Red Star Express",
+                    "Star",
                     "Hero"
                 ],
                 "files": [
@@ -518,14 +517,14 @@
                 ]
             },
             {
-                "hash": "98ef0d8efe5f476fc160ef2f3bd4be9d5bc1804a799decda75620dfbbc0f7e07",
+                "hash": "1a06c69607488c3e",
                 "brands_involved": [
-                    "Tropicana Shopping Fiesta",
-                    "Time to Shop",
-                    "Champion Lager Beer",
                     "Marketsquare Mall",
                     "The Ultimate Shopping Spree",
-                    "Ibom Tropicana Tradefair"
+                    "Ibom Tropicana Tradefair",
+                    "Champion Lager Beer",
+                    "Time to Shop",
+                    "Tropicana Shopping Fiesta"
                 ],
                 "files": [
                     {
@@ -567,7 +566,7 @@
                 ]
             },
             {
-                "hash": "63b62bf719dc81812ab1f0e9d649dfea35fce045a26909e1777c40fa03bede98",
+                "hash": "b37b574771b38c1c",
                 "brands_involved": [
                     "Aba Miracle Crusade",
                     "Smirnoff Ice"
@@ -588,10 +587,10 @@
                 ]
             },
             {
-                "hash": "03be65eab96b9677c70fbf028608e3a7470fba85542a6c5cf47fbcaf77d587ed",
+                "hash": "30101404830f1de7",
                 "brands_involved": [
-                    "Star",
-                    "Malta Guinness"
+                    "Malta Guinness",
+                    "Star"
                 ],
                 "files": [
                     {
@@ -609,10 +608,10 @@
                 ]
             },
             {
-                "hash": "50bc427d14b689ff8716d5f70b6f97dacde331ce30cf6891aeaa7453db3f5525",
+                "hash": "1e0c311b9a3e3334",
                 "brands_involved": [
-                    "Haisic",
-                    "Bet9Ja"
+                    "Bet9Ja",
+                    "Haisic"
                 ],
                 "files": [
                     {
@@ -630,10 +629,10 @@
                 ]
             },
             {
-                "hash": "65ae297fb76468b92efe454cae45622b230b2a1508dc04a4f79347a8301ffacb",
+                "hash": "30264b4b83ce8d0c",
                 "brands_involved": [
-                    "Jaybest Showroom",
-                    "Bet9Ja"
+                    "Bet9Ja",
+                    "Jaybest Showroom"
                 ],
                 "files": [
                     {
@@ -651,7 +650,7 @@
                 ]
             },
             {
-                "hash": "b1269780d86b9b3dfa79201254fe932b8d12e62090ba9659b6091a8ea6ab4e44",
+                "hash": "644979604030b11",
                 "brands_involved": [
                     "Betano",
                     "Come And Eat At Barz"
@@ -672,10 +671,10 @@
                 ]
             },
             {
-                "hash": "6e979d56533a79fe7527ec420619bcc5b0d3a4389ec4bcaf47ebcf9b895eddf3",
+                "hash": "9c8c012163632363",
                 "brands_involved": [
-                    "Mich Pro",
-                    "Golden Chance Lotto"
+                    "Golden Chance Lotto",
+                    "Mich Pro"
                 ],
                 "files": [
                     {
@@ -693,7 +692,7 @@
                 ]
             },
             {
-                "hash": "17bec7c03e42a82c4d527685d5c7dbb32449870c3cf4f0d80349216179993c26",
+                "hash": "3c736363b3fbc736",
                 "brands_involved": [
                     "Peripesa",
                     "Paripesa"
@@ -714,7 +713,7 @@
                 ]
             },
             {
-                "hash": "4cd167e85bad10f76d03a7bf3514beb608efe279e593e976972e26bb215edd4c",
+                "hash": "9ced6522a254fb11",
                 "brands_involved": [
                     "Paripesa",
                     "Pdp"
@@ -735,7 +734,7 @@
                 ]
             },
             {
-                "hash": "e2517c62fe9ef8b3ea451c6a21116ffe99dcfffbc8d1ef792ea9df39378128ce",
+                "hash": "766c33f2f21481d4",
                 "brands_involved": [
                     "SB Super Pest Solution",
                     "Paripesa"
@@ -756,10 +755,10 @@
                 ]
             },
             {
-                "hash": "b95d544afe36fc673be747777f69d8a4cce6a005ae53756a559d45104a9435a6",
+                "hash": "1e0ba4f09b870c13",
                 "brands_involved": [
-                    "Dominion City",
-                    "Paripesa"
+                    "Paripesa",
+                    "Dominion City"
                 ],
                 "files": [
                     {
@@ -777,7 +776,7 @@
                 ]
             },
             {
-                "hash": "e9fea72bbf0b82864e7057759a0691216487375033953bc2b1c086ea37699f0f",
+                "hash": "582c3e3a21cb4b01",
                 "brands_involved": [
                     "Action Bitters",
                     "Chelsea London Dry Gin"
@@ -798,7 +797,7 @@
                 ]
             },
             {
-                "hash": "eb72eaf9f4005302ed6a3e92fa7565810f5fb8af462c0c2b6e04b079a0871b47",
+                "hash": "cbdbf5e64e2ca448",
                 "brands_involved": [
                     "Kotec Brick Tiles",
                     "Regime Cooking Gas"
@@ -819,7 +818,7 @@
                 ]
             },
             {
-                "hash": "ea7f09c99d1e860120d7741204589a33ef9f312ab95b1eed25932f4104341091",
+                "hash": "d43350d6a070800",
                 "brands_involved": [
                     "Keystone British School",
                     "U2 Aluminum Products"
@@ -840,10 +839,10 @@
                 ]
             },
             {
-                "hash": "9dbf6bcfc5fdce16d61a05a090107bf0ac56bbcdae930087b59521cdd4381583",
+                "hash": "d0e4e4e0fefffff0",
                 "brands_involved": [
-                    "Dstv",
-                    "Gotv"
+                    "Gotv",
+                    "Dstv"
                 ],
                 "files": [
                     {
@@ -861,10 +860,10 @@
                 ]
             },
             {
-                "hash": "dc1aa8537364a0cec39ade25350181252c75c4728c9de0301a8c37eac1149445",
+                "hash": "fbfc606397ee8314",
                 "brands_involved": [
-                    "Dstv",
-                    "Gotv"
+                    "Gotv",
+                    "Dstv"
                 ],
                 "files": [
                     {
@@ -882,7 +881,7 @@
                 ]
             },
             {
-                "hash": "41c18c03fac0c038cb0686223e3c374512402977f656b3a0e431755bbe6dcfc2",
+                "hash": "c345613b103b3928",
                 "brands_involved": [
                     "Travel in Real Comfort",
                     "Whippy Mayonnaise"
@@ -903,7 +902,7 @@
                 ]
             },
             {
-                "hash": "5bfa87034f9f6b55e4963ae56f31741352bde938fa784a1e01d293325c5a7ceb",
+                "hash": "84a40e88cc0c1e16",
                 "brands_involved": [
                     "Lafarge Cement",
                     "Shoppers Paradise"
@@ -924,10 +923,10 @@
                 ]
             },
             {
-                "hash": "d0b1d6c77364c9d3e8b911f021f6966b197b4d65d2f1eb92d6b5b44395d34d5f",
+                "hash": "373fb7376386060c",
                 "brands_involved": [
-                    "Lafarge Cement",
-                    "Aba Miracle Crusade"
+                    "Aba Miracle Crusade",
+                    "Lafarge Cement"
                 ],
                 "files": [
                     {
@@ -945,10 +944,10 @@
                 ]
             },
             {
-                "hash": "46339efab81e92f56b83e53abd98c47a9a7a6bd774124a36cd00b7e0b286b937",
+                "hash": "f03c036327379393",
                 "brands_involved": [
-                    "Viva Detergent",
-                    "Checkers Custard"
+                    "Checkers Custard",
+                    "Viva Detergent"
                 ],
                 "files": [
                     {
@@ -966,7 +965,7 @@
                 ]
             },
             {
-                "hash": "c5c0edaad0e366d9813e5feb8402f700e60f08b72eeb8cecdafdb34fadc03163",
+                "hash": "210b0e06c80c6e8e",
                 "brands_involved": [
                     "Kelloggs",
                     "Daca"
@@ -987,7 +986,7 @@
                 ]
             },
             {
-                "hash": "56b8dda91b21d9dca2b1458a921c0c593aebc9d8d6ff366098ffd1bf19b57c6c",
+                "hash": "707044cc7810442",
                 "brands_involved": [
                     "Checkers ChocoTee",
                     "Solar panels"
@@ -1008,10 +1007,10 @@
                 ]
             },
             {
-                "hash": "fca624d4e04edd87c42b60a31445613f6330f320fbd65b82306cdf7628343e0e",
+                "hash": "45134be93d1f2f66",
                 "brands_involved": [
-                    "Checkers ChocoTee",
                     "Cedaa Yoghurt",
+                    "Checkers ChocoTee",
                     "Skyrun"
                 ],
                 "files": [
@@ -1036,10 +1035,10 @@
                 ]
             },
             {
-                "hash": "3127e393dc50753a4507e4865dd41f0d463d126b1f130fa65bfb7a9cf7321ea7",
+                "hash": "f9f92c3ee5e0c0e0",
                 "brands_involved": [
-                    "Checkers ChocoTee",
-                    "Islamic Medicine"
+                    "Islamic Medicine",
+                    "Checkers ChocoTee"
                 ],
                 "files": [
                     {
@@ -1057,7 +1056,7 @@
                 ]
             },
             {
-                "hash": "3d35f3319bb065f1f214cc0de271cfc8ef2989fc1e0de6a5b2561b3ef57b9dcc",
+                "hash": "f0e4d6d8853ce000",
                 "brands_involved": [
                     "Pop Cola",
                     "Tom Tom"
@@ -1078,7 +1077,7 @@
                 ]
             },
             {
-                "hash": "9d6e9d6c0919c2d18ad67882622784788dc3a4c96d1c69d02bf4521391a54812",
+                "hash": "238f0d1d3dde9f1f",
                 "brands_involved": [
                     "Evaris Bread",
                     "The Labourer are Few"
@@ -1099,7 +1098,7 @@
                 ]
             },
             {
-                "hash": "e95d3bce3b503225f4795ae67da914be7ccb1b66df7cad4cd689f193af1e5971",
+                "hash": "21114dce85160330",
                 "brands_involved": [
                     "Best Nkwobi",
                     "Ruger"
@@ -1120,7 +1119,7 @@
                 ]
             },
             {
-                "hash": "49a4c5fec0949fdd3cebb22151ad0c8cf77358fd3865e23ab94b3b1f8af5fd19",
+                "hash": "b6dee70418f36369",
                 "brands_involved": [
                     "Jazz Restaurant",
                     "Buy Sell and Swap"
@@ -1141,10 +1140,10 @@
                 ]
             },
             {
-                "hash": "10cefc907d212bdc58561a85067fbe37efcd62251dcc6fbc2a457798fdd44d43",
+                "hash": "1e7ca9993a08cf31",
                 "brands_involved": [
-                    "Jollys Fried Chicken",
-                    "Opay"
+                    "Opay",
+                    "Jollys Fried Chicken"
                 ],
                 "files": [
                     {
@@ -1162,10 +1161,10 @@
                 ]
             },
             {
-                "hash": "2a0de07bbe0174ca137ba11e0ad05d3fce9a729f4cd1e9875622cc3fdad626e9",
+                "hash": "25471e1d32b2225a",
                 "brands_involved": [
-                    "Zimnath Properties Ltd",
-                    "Josephs Pot"
+                    "Josephs Pot",
+                    "Zimnath Properties Ltd"
                 ],
                 "files": [
                     {
@@ -1183,7 +1182,7 @@
                 ]
             },
             {
-                "hash": "0dd251049915ee24485147c40c5c07fd98ee31b9639ff1ff3ce0efec4a8cb154",
+                "hash": "691f8f6c46032110",
                 "brands_involved": [
                     "UZ Update",
                     "Ofe Owerri"
@@ -1204,10 +1203,10 @@
                 ]
             },
             {
-                "hash": "32579fa43909dd37372c543263e46e5cf1f203564e65c48cff828ffec7ccb62c",
+                "hash": "cc880c96c2c17eda",
                 "brands_involved": [
-                    "Nuet",
-                    "Kick Start your real estate Journey"
+                    "Kick Start your real estate Journey",
+                    "Nuet"
                 ],
                 "files": [
                     {
@@ -1225,11 +1224,11 @@
                 ]
             },
             {
-                "hash": "c5ce0c70cc92232c76da1c1ddabd38ba8ae72ff16e0900fa3890d12f19e042a7",
+                "hash": "4c0449e1010e4018",
                 "brands_involved": [
-                    "Solid Foundation",
                     "Combo Menu",
-                    "Akamu Compulsory"
+                    "Akamu Compulsory",
+                    "Solid Foundation"
                 ],
                 "files": [
                     {
@@ -1253,10 +1252,10 @@
                 ]
             },
             {
-                "hash": "aad3343248f6245e2bc4f48f86c96b64efa8a060d3a7a9dc02ea43d5051f7998",
+                "hash": "d9b46c2b9b7fdb92",
                 "brands_involved": [
-                    "Great Physician and Medical Services",
-                    "Taste The Flavour"
+                    "Taste The Flavour",
+                    "Great Physician and Medical Services"
                 ],
                 "files": [
                     {
@@ -1274,7 +1273,7 @@
                 ]
             },
             {
-                "hash": "5133e08eaa3f663a673a6d91c12570ba528aebdaa1b83c540502e5080c9dd9b0",
+                "hash": "4e2686860f9b2553",
                 "brands_involved": [
                     "Keystone British Schools",
                     "Taste The Flavour of our Fishermans"
@@ -1301,10 +1300,10 @@
                 ]
             },
             {
-                "hash": "97a0e7eae549a642e03dfd95b529c5d556f04cb7dee21d6214fa34d242779a8f",
+                "hash": "439b9bdf650d0c2e",
                 "brands_involved": [
-                    "Mich Pro",
-                    "Happy Hour Special"
+                    "Happy Hour Special",
+                    "Mich Pro"
                 ],
                 "files": [
                     {
@@ -1322,7 +1321,7 @@
                 ]
             },
             {
-                "hash": "363fdd739a6cdab4bb4ad9839c896238f219c74662f7526cb37b56d9deaed5f7",
+                "hash": "eef8b892ce7febf9",
                 "brands_involved": [
                     "Heart of the Family",
                     "Hotel"
@@ -1343,12 +1342,12 @@
                 ]
             },
             {
-                "hash": "17337975c8c8385ec7567add56d9a9f27053ad7346f2fde7a1dee4e54b180d1b",
+                "hash": "fffefe52b1e01efc",
                 "brands_involved": [
-                    "Fearless",
-                    "Malta Guinness",
                     "Laziz Oil",
-                    "Close Up Toothpaste"
+                    "Malta Guinness",
+                    "Close Up Toothpaste",
+                    "Fearless"
                 ],
                 "files": [
                     {
@@ -1378,10 +1377,10 @@
                 ]
             },
             {
-                "hash": "0663052a5f26d28fba14e9e511dc5d3a0bfe2bd8d2acb15ff53b5bcbeea71f10",
+                "hash": "299785878dad0b58",
                 "brands_involved": [
-                    "Praise Jam",
-                    "Laziz Oil"
+                    "Laziz Oil",
+                    "Praise Jam"
                 ],
                 "files": [
                     {
@@ -1399,10 +1398,10 @@
                 ]
             },
             {
-                "hash": "a4ea28d0ac31d77b817e5874f0732cd55486dea16603759fe3389857a6b602a8",
+                "hash": "7071edc5e1b0c0c",
                 "brands_involved": [
-                    "Great God",
-                    "Laziz Oil"
+                    "Laziz Oil",
+                    "Great God"
                 ],
                 "files": [
                     {
@@ -1420,10 +1419,10 @@
                 ]
             },
             {
-                "hash": "9df4d7add85dd0377bf57762ed13c8fd0bfdcf649c7ebe22f7aadf17fd43a530",
+                "hash": "53334f5c9e3f68ee",
                 "brands_involved": [
-                    "Brown Sugar Hotel and Apartment",
-                    "Laziz Oil"
+                    "Laziz Oil",
+                    "Brown Sugar Hotel and Apartment"
                 ],
                 "files": [
                     {
@@ -1441,10 +1440,10 @@
                 ]
             },
             {
-                "hash": "04ee24a53d6a236db680a1b17749e46b1e4974c24fa41dd367c5c6c87ac9fb8b",
+                "hash": "f038485971a9ad8",
                 "brands_involved": [
-                    "Honey Tone",
-                    "Power Oil"
+                    "Power Oil",
+                    "Honey Tone"
                 ],
                 "files": [
                     {
@@ -1462,10 +1461,10 @@
                 ]
             },
             {
-                "hash": "c61139e59fec001b62cf413b31240ee2012809c560c4c8e3e350550511155219",
+                "hash": "7662cef870b2b4b",
                 "brands_involved": [
-                    "Mamador Oil",
-                    "Hidecor Quality Paint"
+                    "Hidecor Quality Paint",
+                    "Mamador Oil"
                 ],
                 "files": [
                     {
@@ -1483,7 +1482,7 @@
                 ]
             },
             {
-                "hash": "40e44ca3dc84ca7d40968574fc59c81fa4be2be9ff7b17cadb1f80bd6d96364b",
+                "hash": "44b4a2fb3174d",
                 "brands_involved": [
                     "Patfon Schools",
                     "Mamador Oil",
@@ -1511,10 +1510,10 @@
                 ]
             },
             {
-                "hash": "4afac804116824397b72d543495389234fcece6ba28afa274f89c01d6e7b1b43",
+                "hash": "9111211d3970fcec",
                 "brands_involved": [
-                    "Zyn Oil",
-                    "Rambo Insecticide"
+                    "Rambo Insecticide",
+                    "Zyn Oil"
                 ],
                 "files": [
                     {
@@ -1532,7 +1531,7 @@
                 ]
             },
             {
-                "hash": "84fa946f67944488f779846ce37bcb312f29d8172f5d064b8164b14288d7c026",
+                "hash": "93119256d1067871",
                 "brands_involved": [
                     "Pop Cola",
                     "Viva Detergent"
@@ -1553,11 +1552,11 @@
                 ]
             },
             {
-                "hash": "4658ea65c5abd72845d75de67c1ff8b51acda6ca988cd62ee63d5a0f9354942e",
+                "hash": "fefe1e96633b387c",
                 "brands_involved": [
                     "Pop Cola",
-                    "Solar panels",
-                    "Royal Electronics"
+                    "Royal Electronics",
+                    "Solar panels"
                 ],
                 "files": [
                     {
@@ -1581,10 +1580,10 @@
                 ]
             },
             {
-                "hash": "ac7579125cb6a720f1f27c00ee107ff5954cb4d7ce09ccb2d5369324cf8ad6a3",
+                "hash": "40c17f7bf2f2fbf9",
                 "brands_involved": [
-                    "Revive and Shine",
-                    "Cedaa Yoghurt"
+                    "Cedaa Yoghurt",
+                    "Revive and Shine"
                 ],
                 "files": [
                     {
@@ -1602,7 +1601,7 @@
                 ]
             },
             {
-                "hash": "7d07e9b57f767f9459a55240ba33ea49127231f18c92ac84c4a3e1583669e4c4",
+                "hash": "c09c95d2d0c000",
                 "brands_involved": [
                     "24K",
                     "Dudu Milk"
@@ -1623,10 +1622,10 @@
                 ]
             },
             {
-                "hash": "66fc8a6d8cfa78e74e135c69fb3dc2df367f948addc0bd53f828e0f9c89f0432",
+                "hash": "3b99cf8d0d8f010c",
                 "brands_involved": [
-                    "Africans in the Church Service",
-                    "BBStar"
+                    "BBStar",
+                    "Africans in the Church Service"
                 ],
                 "files": [
                     {
@@ -1644,7 +1643,7 @@
                 ]
             },
             {
-                "hash": "262b9d44c29d7882620db8acd3042b1da737c611741ff277850be9e92a5b3531",
+                "hash": "ffef6f6e6c76fcff",
                 "brands_involved": [
                     "Super Kill Coil",
                     "Viju Milk"
@@ -1665,14 +1664,14 @@
                 ]
             },
             {
-                "hash": "41cfb1ce3b704a4ed71465a1362eae659d6dfd1d61e6bd366dd54bfc9f59a672",
+                "hash": "eea22321e9f0c082",
                 "brands_involved": [
-                    "Jumbo Juice",
                     "Infinity Solar",
+                    "Lending Agency",
                     "24K",
-                    "Sona Table Water",
                     "Glamstar",
-                    "Lending Agency"
+                    "Sona Table Water",
+                    "Jumbo Juice"
                 ],
                 "files": [
                     {
@@ -1720,10 +1719,10 @@
                 ]
             },
             {
-                "hash": "728a852a1517bbb515fac3a9a550935185865857e8e2ff568579757322cb085e",
+                "hash": "40c0a048c0010040",
                 "brands_involved": [
-                    "Too Clean",
-                    "Nivea"
+                    "Nivea",
+                    "Too Clean"
                 ],
                 "files": [
                     {
@@ -1741,10 +1740,10 @@
                 ]
             },
             {
-                "hash": "996266ed9efff7091689a08f11483bb9bac04ebcc75aeb5a61fccafa6b10f821",
+                "hash": "fffde9edb19190f0",
                 "brands_involved": [
-                    "Glamstar",
-                    "Nivea"
+                    "Nivea",
+                    "Glamstar"
                 ],
                 "files": [
                     {
@@ -1762,10 +1761,10 @@
                 ]
             },
             {
-                "hash": "2695b5cecaf06533d68b5cc0d611ecd476bf3411149ac827e06e6b4795d6570f",
+                "hash": "7f73170e32600000",
                 "brands_involved": [
-                    "Viva Detergent",
-                    "Nivea"
+                    "Nivea",
+                    "Viva Detergent"
                 ],
                 "files": [
                     {
@@ -1783,10 +1782,10 @@
                 ]
             },
             {
-                "hash": "55358a6e7a25fda0dc72134b3ed12bfc4d42957f103507ebead7cd38568e1be3",
+                "hash": "8074d0d83d2d3d1",
                 "brands_involved": [
-                    "Ekklesia",
-                    "Tag Deodorant"
+                    "Tag Deodorant",
+                    "Ekklesia"
                 ],
                 "files": [
                     {
@@ -1816,7 +1815,7 @@
                 ]
             },
             {
-                "hash": "1f273c12a64c00371f56b137a431afc3ce7a3a4a94d8140354d54467b7e17a18",
+                "hash": "516f91d8c5516238",
                 "brands_involved": [
                     "Clothes",
                     "Viva Detergent"
@@ -1837,13 +1836,13 @@
                 ]
             },
             {
-                "hash": "64b7d71ac42c619ff278846abe5b3372ba819577505243d459e4b7fc1ca36c27",
+                "hash": "73c3074753121010",
                 "brands_involved": [
-                    "Jumbo Juice",
                     "Fearless",
-                    "Elegance",
                     "Viva Detergent",
-                    "NNPP"
+                    "NNPP",
+                    "Elegance",
+                    "Jumbo Juice"
                 ],
                 "files": [
                     {
@@ -1885,10 +1884,10 @@
                 ]
             },
             {
-                "hash": "f248f7852f667f4b2d89de93a7adebd28c9a028db2704a10a1ff2cb71b1856d9",
+                "hash": "e1f0f06447382727",
                 "brands_involved": [
-                    "Viva Detergent",
-                    "So Klin"
+                    "So Klin",
+                    "Viva Detergent"
                 ],
                 "files": [
                     {
@@ -1906,7 +1905,7 @@
                 ]
             },
             {
-                "hash": "b9b1097773cedf5d2b0387e333ea288360200307fa457a745832c7018309cba9",
+                "hash": "616bb69e5c2b6743",
                 "brands_involved": [
                     "Viva Detergent",
                     "Ascend the throne"
@@ -1927,10 +1926,10 @@
                 ]
             },
             {
-                "hash": "83b2c670c756c60e0dfb78bf88f131eafff16ceccbfd9c5ba01b71d056819bc9",
+                "hash": "6080cc0c14ccc703",
                 "brands_involved": [
-                    "Foodco",
-                    "Good Mama"
+                    "Good Mama",
+                    "Foodco"
                 ],
                 "files": [
                     {
@@ -1948,10 +1947,10 @@
                 ]
             },
             {
-                "hash": "894a9a8b8e5e460b02596fcd73423aab33fa72a128e8242941fb786c904baf91",
+                "hash": "101611115040203",
                 "brands_involved": [
-                    "Too Clean",
-                    "Solar Power"
+                    "Solar Power",
+                    "Too Clean"
                 ],
                 "files": [
                     {
@@ -1969,10 +1968,10 @@
                 ]
             },
             {
-                "hash": "3451a66591642732a62c0901a618b02b1fe769642a8318a7600f4d4fdeba5676",
+                "hash": "100a1a1b1a71e061",
                 "brands_involved": [
-                    "Fearless",
-                    "Too Clean"
+                    "Too Clean",
+                    "Fearless"
                 ],
                 "files": [
                     {
@@ -1990,10 +1989,10 @@
                 ]
             },
             {
-                "hash": "3445e6910dcc88638fba87e98a4e97dcd926e03ceb0ec2d715e82f4e49d4517f",
+                "hash": "7f1706323928a701",
                 "brands_involved": [
-                    "Nada Detargent",
-                    "Phone Accessories"
+                    "Phone Accessories",
+                    "Nada Detargent"
                 ],
                 "files": [
                     {
@@ -2011,10 +2010,10 @@
                 ]
             },
             {
-                "hash": "a77007ce79af336846f0ee123bf3ccf3e24c15d19c9e340a6554493b3bed83ed",
+                "hash": "c6c949b10cc5f0f8",
                 "brands_involved": [
-                    "Aimtoget",
-                    "Cnt"
+                    "Cnt",
+                    "Aimtoget"
                 ],
                 "files": [
                     {
@@ -2032,10 +2031,10 @@
                 ]
             },
             {
-                "hash": "2dd4a38bc82448bdc6a8b29236440836ec3a9af94a57078a33b260a2ac2d9970",
+                "hash": "f873f331b131424d",
                 "brands_involved": [
-                    "The Nest Montessori School",
-                    "Aimtoget"
+                    "Aimtoget",
+                    "The Nest Montessori School"
                 ],
                 "files": [
                     {
@@ -2053,10 +2052,10 @@
                 ]
             },
             {
-                "hash": "78518f018d46a12da84d455f8b7fb332dae01c7521598b6113cf1a9f825b5e4f",
+                "hash": "389e2e5e03c7870e",
                 "brands_involved": [
-                    "Brando Group Of Companies",
-                    "Aba Miracle Crusade"
+                    "Aba Miracle Crusade",
+                    "Brando Group Of Companies"
                 ],
                 "files": [
                     {
@@ -2074,7 +2073,7 @@
                 ]
             },
             {
-                "hash": "e50a44fe8ad6bf39694bf3b8068da8f6dfbd095e7c1a10059a0f7a92bd72e8bf",
+                "hash": "9ca7a756052b0201",
                 "brands_involved": [
                     "Rayfield Garden City Estate",
                     "Appclick Ict Academy"
@@ -2095,10 +2094,10 @@
                 ]
             },
             {
-                "hash": "0375c3ca7b4458816a3bf7727e313a7f1fc8a2cd88daa1716c03b896354b3849",
+                "hash": "70b05089a9609426",
                 "brands_involved": [
-                    "University",
-                    "NNPP"
+                    "NNPP",
+                    "University"
                 ],
                 "files": [
                     {
@@ -2116,7 +2115,7 @@
                 ]
             },
             {
-                "hash": "3edf99055f949182fea94a012030ab8b7d72044bfbcb1b9d4815e1439368fe29",
+                "hash": "2d27905333070100",
                 "brands_involved": [
                     "Cnt",
                     "Oyo State Government"
@@ -2149,10 +2148,10 @@
                 ]
             },
             {
-                "hash": "2a2b830926985cc7dbcfb80f3137343795f9d64d3e2ed70827a4867b94f87e5c",
+                "hash": "61405917834a0408",
                 "brands_involved": [
-                    "Glamstar",
-                    "Ajinomoto"
+                    "Ajinomoto",
+                    "Glamstar"
                 ],
                 "files": [
                     {
@@ -2170,10 +2169,10 @@
                 ]
             },
             {
-                "hash": "6cf98e29b66f325173f815530f3a191fb081a76e7685b858acfcbe5f8b9c4a8d",
+                "hash": "f1f030004148d810",
                 "brands_involved": [
-                    "Fearless",
-                    "Glamstar"
+                    "Glamstar",
+                    "Fearless"
                 ],
                 "files": [
                     {
@@ -2191,10 +2190,10 @@
                 ]
             },
             {
-                "hash": "f1a0470cb325e3e4aa3d85fbc37792a9b29c49dee612b4ad5be8502eefd4c6c3",
+                "hash": "1c65e39bcb93e1c1",
                 "brands_involved": [
-                    "Hisense",
-                    "Lg Showroom"
+                    "Lg Showroom",
+                    "Hisense"
                 ],
                 "files": [
                     {
@@ -2212,12 +2211,12 @@
                 ]
             },
             {
-                "hash": "051ec828e3675dae3115a36b2a9fcd9d4339aca60dfb270a0492add65a5aacaf",
+                "hash": "55122925081861c9",
                 "brands_involved": [
                     "Scanfrost Electronics",
+                    "Lg",
                     "Turkish Furniture",
-                    "Tcl Electronics",
-                    "Lg"
+                    "Tcl Electronics"
                 ],
                 "files": [
                     {
@@ -2247,10 +2246,10 @@
                 ]
             },
             {
-                "hash": "7832df74b76cbcfa28e1d861983f93591f857216ed146bbf7279324fb60ebe9b",
+                "hash": "b6e7868661e5e48c",
                 "brands_involved": [
-                    "Snow Cargo Services Ltd",
-                    "Lg"
+                    "Lg",
+                    "Snow Cargo Services Ltd"
                 ],
                 "files": [
                     {
@@ -2268,11 +2267,11 @@
                 ]
             },
             {
-                "hash": "24e3200b4deff887a902d3ebcab515009d6696ecab96d3aa06fe7404be5844c7",
+                "hash": "78f8f87a64f9636",
                 "brands_involved": [
-                    "Solar Solution for You",
                     "Apc",
-                    "Lg"
+                    "Lg",
+                    "Solar Solution for You"
                 ],
                 "files": [
                     {
@@ -2296,10 +2295,10 @@
                 ]
             },
             {
-                "hash": "d8053ed8eaa89af2a122778bdd421b060f38146dd8fba08d6dd4cfddef39f3b2",
+                "hash": "e624275fb961c180",
                 "brands_involved": [
-                    "Malta Guinness",
-                    "Richome Electronic"
+                    "Richome Electronic",
+                    "Malta Guinness"
                 ],
                 "files": [
                     {
@@ -2317,10 +2316,10 @@
                 ]
             },
             {
-                "hash": "00afb27f97308a1b16d9f404ea148ccafbb45a00931821bec8b4c8464e8ffe56",
+                "hash": "d963c38428310010",
                 "brands_involved": [
-                    "Solat",
-                    "Top Success"
+                    "Top Success",
+                    "Solat"
                 ],
                 "files": [
                     {
@@ -2344,10 +2343,10 @@
                 ]
             },
             {
-                "hash": "56bd449fef30203b30e94f19766e4119e2493b943ab3a558746d4133675b2231",
+                "hash": "3bbb1b193de38001",
                 "brands_involved": [
-                    "Fearless",
-                    "2nd Digital Conference"
+                    "2nd Digital Conference",
+                    "Fearless"
                 ],
                 "files": [
                     {
@@ -2365,10 +2364,10 @@
                 ]
             },
             {
-                "hash": "d797beeb86ae284f2b1e5a3496bf519a483cb4eafc8c61177dd1a1711042b448",
+                "hash": "f45c3f36fcbcccf",
                 "brands_involved": [
-                    "Jokes Apart",
-                    "Sonia Tomato Mix"
+                    "Sonia Tomato Mix",
+                    "Jokes Apart"
                 ],
                 "files": [
                     {
@@ -2386,7 +2385,7 @@
                 ]
             },
             {
-                "hash": "c68b243cd07b8daa6e978f714f10691445167712fe785e6ed442037f13952ff0",
+                "hash": "829383a589a9a332",
                 "brands_involved": [
                     "Im the Light of the World",
                     "Jokes Apart"
@@ -2407,7 +2406,7 @@
                 ]
             },
             {
-                "hash": "00203abeca817426f7eba38c38c1955a2b98653b5fe8cc620fa7b7ce382befe7",
+                "hash": "bfbf471333f6f7f7",
                 "brands_involved": [
                     "Deaconess Florence Nduagu",
                     "Mich Pro"
@@ -2428,7 +2427,7 @@
                 ]
             },
             {
-                "hash": "c52b936195abb2b258d82896d2eccd77e492dbfd7d635e37388f9774217af22a",
+                "hash": "32139f181c05000a",
                 "brands_involved": [
                     "Vanish Insecticide",
                     "Late Archbishop Moses Ufomba"
@@ -2449,10 +2448,10 @@
                 ]
             },
             {
-                "hash": "e5bb84414e0154a0caa138feb458bb82be51f54adea8f9304367dd21d7fcd2ae",
+                "hash": "595765351756170f",
                 "brands_involved": [
-                    "Mich Pro",
-                    "Chief Rose Onungwa"
+                    "Chief Rose Onungwa",
+                    "Mich Pro"
                 ],
                 "files": [
                     {
@@ -2470,7 +2469,7 @@
                 ]
             },
             {
-                "hash": "6627123b67850077139926e18fea94dd182993438d5b58b9a588cfc7001efc10",
+                "hash": "122f9a523b606070",
                 "brands_involved": [
                     "Late Nze Gilbert Ibe",
                     "Sky Furniture and Interior"
@@ -2491,10 +2490,10 @@
                 ]
             },
             {
-                "hash": "26e54ec46d9c9ec82261d119cdcc14810f89301cf96d51dcf28a7c5d68977d55",
+                "hash": "1846c1c3ec6c62f",
                 "brands_involved": [
-                    "67th Anniversary",
-                    "Opay"
+                    "Opay",
+                    "67th Anniversary"
                 ],
                 "files": [
                     {
@@ -2512,7 +2511,7 @@
                 ]
             },
             {
-                "hash": "eb6d54d03ec40126a06bbe8e73a4ea5547b1f0528cc392ffcd0b7bebaf5b9355",
+                "hash": "441010c2c960406",
                 "brands_involved": [
                     "Classic Cube",
                     "Trade Fair"
@@ -2533,10 +2532,10 @@
                 ]
             },
             {
-                "hash": "6776a9f12c8156f2117436f39d25feb9c72f1a7c02ee7b37ae851ace0949db6f",
+                "hash": "4999191a4e830901",
                 "brands_involved": [
-                    "Infinity Solar",
-                    "Trade Fair"
+                    "Trade Fair",
+                    "Infinity Solar"
                 ],
                 "files": [
                     {
@@ -2554,10 +2553,10 @@
                 ]
             },
             {
-                "hash": "1714931831d9b29e78f2159ca6b88f04a6e08d7b358a59cbd4e1d089d7a63ac5",
+                "hash": "ff7a6d6df27241b1",
                 "brands_involved": [
-                    "TB Joshua Evangelist Live",
-                    "Sarah Akpan"
+                    "Sarah Akpan",
+                    "TB Joshua Evangelist Live"
                 ],
                 "files": [
                     {
@@ -2575,7 +2574,7 @@
                 ]
             },
             {
-                "hash": "70c2bdca3c907200d6ff65d78d7a62961a403994554d960fe01025473e05a22e",
+                "hash": "2111dbf636333c3e",
                 "brands_involved": [
                     "Ukwa Carnival 2025",
                     "Mich Pro"
@@ -2596,10 +2595,10 @@
                 ]
             },
             {
-                "hash": "06e3e0d10222fd6523d9af45457a1a4f8d72f81beb5863b406d4324fc505f9d4",
+                "hash": "fbcb4fbd94b4b484",
                 "brands_involved": [
-                    "Flodent",
-                    "Fenico"
+                    "Fenico",
+                    "Flodent"
                 ],
                 "files": [
                     {
@@ -2617,10 +2616,10 @@
                 ]
             },
             {
-                "hash": "b646c2492f6ef19f336a8f86600af26a91f654719285631a95f153f532756e9b",
+                "hash": "a95ad0c9cde1a164",
                 "brands_involved": [
-                    "Making Luxury Available",
-                    "Gloch Stylistic Limited"
+                    "Gloch Stylistic Limited",
+                    "Making Luxury Available"
                 ],
                 "files": [
                     {
@@ -2638,10 +2637,10 @@
                 ]
             },
             {
-                "hash": "981bdc4691c5a38d5ff56579e7c5a1ffe23a56cad9410dad8dc8efdc3fae5e96",
+                "hash": "3465cfddcdce9d4e",
                 "brands_involved": [
-                    "Tecno",
-                    "Vaibs and Lifestyle"
+                    "Vaibs and Lifestyle",
+                    "Tecno"
                 ],
                 "files": [
                     {
@@ -2659,10 +2658,10 @@
                 ]
             },
             {
-                "hash": "133eda5367f2ad4c3a97b4464c6be44b3d88deb370b28d34ff499b9114691aa7",
+                "hash": "19194b458e9b3266",
                 "brands_involved": [
-                    "Kemcy Touch",
-                    "Presvill Academy"
+                    "Presvill Academy",
+                    "Kemcy Touch"
                 ],
                 "files": [
                     {
@@ -2680,10 +2679,10 @@
                 ]
             },
             {
-                "hash": "1b5f8e926bc96ed247d323e255a81454094a1ba1fcba0733a79cc6bf48b77703",
+                "hash": "2c126f2f4443c58c",
                 "brands_involved": [
-                    "Phlorahstitches Fashion Academy",
-                    "Opay"
+                    "Opay",
+                    "Phlorahstitches Fashion Academy"
                 ],
                 "files": [
                     {
@@ -2701,10 +2700,10 @@
                 ]
             },
             {
-                "hash": "6814509930de2e411aefef8f01ad0ab4ad43862e3f10e2942dab745ee0f1f03f",
+                "hash": "349db3d0d1b33353",
                 "brands_involved": [
-                    "Truecaller",
-                    "Phlorahstitches Fashion Academy"
+                    "Phlorahstitches Fashion Academy",
+                    "Truecaller"
                 ],
                 "files": [
                     {
@@ -2728,10 +2727,10 @@
                 ]
             },
             {
-                "hash": "840fdd953a3a4afd91c411ad7f83bf962abcfc7d767c6fe34114692224b9792d",
+                "hash": "9db16f6b33c50c0c",
                 "brands_involved": [
-                    "Destiny Child Scientific Academy",
-                    "TIKO Fashion Store"
+                    "TIKO Fashion Store",
+                    "Destiny Child Scientific Academy"
                 ],
                 "files": [
                     {
@@ -2749,10 +2748,10 @@
                 ]
             },
             {
-                "hash": "ebaeee110b038bf7693c731fa908e59e0f72c19fd249ea8ea70095e6826ca676",
+                "hash": "2704b3b4c69ee004",
                 "brands_involved": [
-                    "Singles Conference",
-                    "Work And Chop"
+                    "Work And Chop",
+                    "Singles Conference"
                 ],
                 "files": [
                     {
@@ -2770,7 +2769,7 @@
                 ]
             },
             {
-                "hash": "6c1c41df04f320ee909891a09255379ae9445f4a589f929e5fc25fc8080573ee",
+                "hash": "b3374e1e9676df7f",
                 "brands_involved": [
                     "Hope For All",
                     "Work And Chop"
@@ -2791,7 +2790,7 @@
                 ]
             },
             {
-                "hash": "d33e05c23819da1b9f06e814c0c5bb33efdd4df62418b3cbf7effdc650f73190",
+                "hash": "1fb6b72731382edb",
                 "brands_involved": [
                     "Og Logistics Pro",
                     "Work And Chop"
@@ -2812,10 +2811,10 @@
                 ]
             },
             {
-                "hash": "74badf308082767f64413835615d6429f78c3c8e95ac6ef6b73cdcfc8e6fa355",
+                "hash": "301dcbd614b47ebe",
                 "brands_involved": [
-                    "Colgate Toothpaste",
-                    "Work And Chop"
+                    "Work And Chop",
+                    "Colgate Toothpaste"
                 ],
                 "files": [
                     {
@@ -2833,7 +2832,7 @@
                 ]
             },
             {
-                "hash": "e17917fc3895858d734f0631a993dc8ea0ded2ad5388a36eb8c2db9cc01c12c2",
+                "hash": "6020308000800060",
                 "brands_involved": [
                     "Rambo Insecticide",
                     "Moniepoint Mfb"
@@ -2854,10 +2853,10 @@
                 ]
             },
             {
-                "hash": "1597db63a6ee9914a20e391ea47577861e2f0c59711a85cb19a824f4d46f92e1",
+                "hash": "87954f0cd2fc39e3",
                 "brands_involved": [
-                    "Moniepoint Mfb",
-                    "Opay"
+                    "Opay",
+                    "Moniepoint Mfb"
                 ],
                 "files": [
                     {
@@ -2875,10 +2874,10 @@
                 ]
             },
             {
-                "hash": "557fbb43df65836682109e90c0fa31a194bdd7f46a86a7bb06943e54e8e76434",
+                "hash": "659f939767e7c3c1",
                 "brands_involved": [
-                    "Indomie Noodles",
-                    "Opay"
+                    "Opay",
+                    "Indomie Noodles"
                 ],
                 "files": [
                     {
@@ -2896,10 +2895,10 @@
                 ]
             },
             {
-                "hash": "0891c958af528ca4cb8d2d8633286542a7bcdc4e12d848bdb95476b547c50458",
+                "hash": "c06136361b1363e3",
                 "brands_involved": [
-                    "Colgate Toothpaste",
-                    "Opay"
+                    "Opay",
+                    "Colgate Toothpaste"
                 ],
                 "files": [
                     {
@@ -2917,10 +2916,10 @@
                 ]
             },
             {
-                "hash": "4306e7eb202254ad9f80b1a4cafdb77fafaf0aea249edd17b77d6ec5fdd0ec87",
+                "hash": "6e2f0d0f167273f1",
                 "brands_involved": [
-                    "7craft Foam",
-                    "De Moon Relaxation Place"
+                    "De Moon Relaxation Place",
+                    "7craft Foam"
                 ],
                 "files": [
                     {
@@ -2938,10 +2937,10 @@
                 ]
             },
             {
-                "hash": "a9f554c2dbf1838a98f61382fec2e1d9ca2662904604a9ba22e361a173e4f482",
+                "hash": "6bb64f4c240d8d84",
                 "brands_involved": [
-                    "Caliet Interiors and Decors",
-                    "Enjoy a New Shopping Experience"
+                    "Enjoy a New Shopping Experience",
+                    "Caliet Interiors and Decors"
                 ],
                 "files": [
                     {
@@ -2959,10 +2958,10 @@
                 ]
             },
             {
-                "hash": "acacefd28b8eb7c399d090aa59e1f98144e1852791584f720cf79d3502b44b4f",
+                "hash": "67ef973bc78726e6",
                 "brands_involved": [
-                    "Elitoks Furniture and Lightning",
-                    "Christ Embassy"
+                    "Christ Embassy",
+                    "Elitoks Furniture and Lightning"
                 ],
                 "files": [
                     {
@@ -2980,10 +2979,10 @@
                 ]
             },
             {
-                "hash": "8160c372ff78e3360fb1105a2f78b47b0d7f1a69bc535cb78620646a3ac8becf",
+                "hash": "ba9c86a766867df0",
                 "brands_involved": [
-                    "Johnsons Furniture",
-                    "Isolak Properties"
+                    "Isolak Properties",
+                    "Johnsons Furniture"
                 ],
                 "files": [
                     {
@@ -3001,7 +3000,7 @@
                 ]
             },
             {
-                "hash": "b74a6a5700901bf20d9d39cbc4fc7e4ab3e28fd2c7ed5a2e0d0829a262f7e098",
+                "hash": "915947767332b537",
                 "brands_involved": [
                     "Lifemate Furniture",
                     "Lifemate",
@@ -3029,7 +3028,7 @@
                 ]
             },
             {
-                "hash": "27245b26defd5cd78b1b4ac6fd44cefb11205d681ecc1362a8e4d591b5583f0a",
+                "hash": "717125151abdc436",
                 "brands_involved": [
                     "Ascend the throne",
                     "Pain Killer"
@@ -3050,10 +3049,10 @@
                 ]
             },
             {
-                "hash": "ef1123d9818ad389381b51a22a83c908da754f4f4ba17114f59cff1ca2f2f8de",
+                "hash": "614055ece2a779c4",
                 "brands_involved": [
-                    "Hope Uzodinma",
-                    "Imo State Government"
+                    "Imo State Government",
+                    "Hope Uzodinma"
                 ],
                 "files": [
                     {
@@ -3071,7 +3070,7 @@
                 ]
             },
             {
-                "hash": "64bc51c753ee3374b02b36fd837dd71a4d9225730b28f9b34ef32a0b81ad4c4c",
+                "hash": "f8fb7e549080c0f0",
                 "brands_involved": [
                     "Identity is wealth",
                     "Lube Engine Oil"
@@ -3092,10 +3091,10 @@
                 ]
             },
             {
-                "hash": "403de9aa202505bcef6b4629bdb59fd22e8a2d5b71ddd818840c8f76054ec59f",
+                "hash": "f3743d3059090f17",
                 "brands_involved": [
-                    "Taking Dominion",
-                    "Welcomes Mr President"
+                    "Welcomes Mr President",
+                    "Taking Dominion"
                 ],
                 "files": [
                     {
@@ -3113,10 +3112,10 @@
                 ]
             },
             {
-                "hash": "cae764b30e8841ce520f804cafbdf2746d91c57940b5cd1e227b2c014fbc4625",
+                "hash": "17012737cdce8737",
                 "brands_involved": [
-                    "Elan Hair Care",
-                    "Destiny for Recovery"
+                    "Destiny for Recovery",
+                    "Elan Hair Care"
                 ],
                 "files": [
                     {
@@ -3134,7 +3133,7 @@
                 ]
             },
             {
-                "hash": "4a3b50e472247813c373a14326ad5437a22cf039eb67d826b03436f5f236ecf8",
+                "hash": "13daac23c9893e0e",
                 "brands_involved": [
                     "Mega Growth",
                     "Pdp"
@@ -3161,10 +3160,10 @@
                 ]
             },
             {
-                "hash": "da87d544f54ca6d821aeb556e6a4fe112c319677223e03255f3c64ad6832305e",
+                "hash": "ad345b99a7030101",
                 "brands_involved": [
-                    "Vietnam Hair Supplier",
-                    "Chicken Republic"
+                    "Chicken Republic",
+                    "Vietnam Hair Supplier"
                 ],
                 "files": [
                     {
@@ -3182,10 +3181,10 @@
                 ]
             },
             {
-                "hash": "aa2e571cb9e98c4ab2f9b8fdc8eb64073bc879682f8577c5466811cb743fcaca",
+                "hash": "99fb4f1f27471987",
                 "brands_involved": [
-                    "Piramal",
-                    "Emiun Table Water"
+                    "Emiun Table Water",
+                    "Piramal"
                 ],
                 "files": [
                     {
@@ -3203,7 +3202,7 @@
                 ]
             },
             {
-                "hash": "886aed0471834c07ae81dd189f935acf7240140184b0e68f0649e8c74fe9f91f",
+                "hash": "5141871f1a082c4f",
                 "brands_involved": [
                     "Great Physician and Medical Services",
                     "Kivo"
@@ -3224,10 +3223,10 @@
                 ]
             },
             {
-                "hash": "010c4da84dd97f8e5e84abed9e6d472c1df2cf3b14c113d4334467555c438d22",
+                "hash": "4b283c91418dc3a7",
                 "brands_involved": [
-                    "God-rsquos Love Terbanacle Internationa",
-                    "Unique Fertility"
+                    "Unique Fertility",
+                    "God-rsquos Love Terbanacle Internationa"
                 ],
                 "files": [
                     {
@@ -3245,7 +3244,7 @@
                 ]
             },
             {
-                "hash": "3fddc7e0d420e05fda9ae7a71c8656434e02ddc1dd78cae48c9982b3acb89e7e",
+                "hash": "9149bb6fcd860727",
                 "brands_involved": [
                     "Dadi Prestige",
                     "Panyu Hotels"
@@ -3266,10 +3265,10 @@
                 ]
             },
             {
-                "hash": "afbe387428d0881178ec7343f87367b8ab261312f8b421b538cefb2cc238c1c2",
+                "hash": "7d2d3d9d4c4c9c1e",
                 "brands_involved": [
-                    "Dominion City",
-                    "Jaybest Electronics"
+                    "Jaybest Electronics",
+                    "Dominion City"
                 ],
                 "files": [
                     {
@@ -3287,7 +3286,7 @@
                 ]
             },
             {
-                "hash": "f48ce26a6ab4ea0b43d71bdf7399d02be825c2082c83d24539ca45a4b6e7baed",
+                "hash": "4c33e3901e7fdfdf",
                 "brands_involved": [
                     "Mewe Electronics",
                     "Straus Wine"
@@ -3308,10 +3307,10 @@
                 ]
             },
             {
-                "hash": "d6eb6a014ec10e6e0598469c6c41c7a4e0327cc7b8dbb5f7232f9e1a2bb0c320",
+                "hash": "3319072787841d3e",
                 "brands_involved": [
-                    "Craycastion Hotel And Suites",
-                    "Sanlam Allianz"
+                    "Sanlam Allianz",
+                    "Craycastion Hotel And Suites"
                 ],
                 "files": [
                     {
@@ -3329,10 +3328,10 @@
                 ]
             },
             {
-                "hash": "d087f67c801cbbdd910a0d2b23708478d7de20dfa778f78a826ab91d54908e54",
+                "hash": "f7bf19c9c479f2f3",
                 "brands_involved": [
-                    "Conquerors Fire Ministry",
-                    "Dovely Palace"
+                    "Dovely Palace",
+                    "Conquerors Fire Ministry"
                 ],
                 "files": [
                     {
@@ -3350,10 +3349,10 @@
                 ]
             },
             {
-                "hash": "14aa83addea0d21f56a843cb4427b78c25ec761af8d1b2ef78d33ceab3d4d410",
+                "hash": "39a78747d3ff370",
                 "brands_involved": [
-                    "Rivonia Garden Hotel and Lounge",
-                    "Dovely Palace"
+                    "Dovely Palace",
+                    "Rivonia Garden Hotel and Lounge"
                 ],
                 "files": [
                     {
@@ -3371,10 +3370,10 @@
                 ]
             },
             {
-                "hash": "9050c766300ad11d451b1265f9d8fe8e035f381ceee315dc4902a5bf7fd714a6",
+                "hash": "3949498e190b1f2d",
                 "brands_involved": [
-                    "Bnc Insecticide",
-                    "Panyu Hotels"
+                    "Panyu Hotels",
+                    "Bnc Insecticide"
                 ],
                 "files": [
                     {
@@ -3392,10 +3391,10 @@
                 ]
             },
             {
-                "hash": "44d314d352b946492717ebb2a9d318b36a067e77fd7ee1c566c6ba10bbfad2db",
+                "hash": "76ce8d9ee2c84020",
                 "brands_involved": [
-                    "Super Kill Coil",
-                    "Felicity Solar"
+                    "Felicity Solar",
+                    "Super Kill Coil"
                 ],
                 "files": [
                     {
@@ -3413,10 +3412,10 @@
                 ]
             },
             {
-                "hash": "6e225b8ee32267b8a42a66d8df0bd91c1fba7271594853b5616c768dad057bcd",
+                "hash": "6bce9efdc58e07d",
                 "brands_involved": [
-                    "School",
                     "NNPP",
+                    "School",
                     "Ammasco Lubricant"
                 ],
                 "files": [
@@ -3441,7 +3440,7 @@
                 ]
             },
             {
-                "hash": "5c91a3bc7ed65ee9daa293085f2051b50e01ce275da37a43b788073c562624ed",
+                "hash": "89373e383d0f0e96",
                 "brands_involved": [
                     "Destiny for Recovery",
                     "Enviable Lubricant"
@@ -3462,7 +3461,7 @@
                 ]
             },
             {
-                "hash": "8223f60cb9f55e34744b970bc68b3f2a2bc5d72a44533142fb083a096685a867",
+                "hash": "13d7430d45010004",
                 "brands_involved": [
                     "Kaltani",
                     "4 Breakthrough All Night",
@@ -3490,10 +3489,10 @@
                 ]
             },
             {
-                "hash": "f575c6cef7052014c77e78f86d40dea88ad4ce04c597d0e7f2ec4b97eae9a068",
+                "hash": "4e4484d4a240effc",
                 "brands_involved": [
-                    "The Nest Montessori School",
-                    "Fanfaro"
+                    "Fanfaro",
+                    "The Nest Montessori School"
                 ],
                 "files": [
                     {
@@ -3511,7 +3510,7 @@
                 ]
             },
             {
-                "hash": "b641082d04ea184cde4fbd90b108fcac46a1396e9bb522f8c2940676ef55febf",
+                "hash": "7ffbf989dee6e2c2",
                 "brands_involved": [
                     "Malta Guinness",
                     "Lube Engine Oil"
@@ -3532,10 +3531,10 @@
                 ]
             },
             {
-                "hash": "13cce8ff55f6ec7b984db3412babcf4b344e44371d90a4a3c5ae8a5a8e510e00",
+                "hash": "1f3f6c544f330200",
                 "brands_involved": [
-                    "Tonimas Lubricant",
-                    "High Classic Printing Press"
+                    "High Classic Printing Press",
+                    "Tonimas Lubricant"
                 ],
                 "files": [
                     {
@@ -3553,7 +3552,7 @@
                 ]
             },
             {
-                "hash": "ee88e9cfb1f05c08a61e6fe9c481fbfb3b05de9e38cf688eccc1e29369d14bcd",
+                "hash": "5c4f0f1e4f1e1b19",
                 "brands_involved": [
                     "Tonimas Lubricant",
                     "Amadeus University"
@@ -3574,7 +3573,7 @@
                 ]
             },
             {
-                "hash": "df063f532d6f8ea0f8a8c2d0f3404b81370f2668cb91066e70b485ed3ab86086",
+                "hash": "368e6ec3d1f9ddb6",
                 "brands_involved": [
                     "Tecno",
                     "Visa Lubricant"
@@ -3595,10 +3594,10 @@
                 ]
             },
             {
-                "hash": "b32b6b32c0012395d8ecb443a9a7a7ae705901e57f4d3b680ab72b7f9d8f4a48",
+                "hash": "3033239307499931",
                 "brands_involved": [
-                    "Alex Otti",
-                    "Long Rider Whiskey"
+                    "Long Rider Whiskey",
+                    "Alex Otti"
                 ],
                 "files": [
                     {
@@ -3616,7 +3615,7 @@
                 ]
             },
             {
-                "hash": "704975cec3366833c3edb0fbb85b64c513edee4343979eaafb7f814afa0e45a3",
+                "hash": "2757c78c3e303c7e",
                 "brands_involved": [
                     "Nolfoods",
                     "Skylar Food Mart"
@@ -3637,10 +3636,10 @@
                 ]
             },
             {
-                "hash": "9fc9aa111c20e0fb3f86a8cec0966187d6b88f792ca20001b6b12b12d6adf4ad",
+                "hash": "a5e77f0c0f0f095f",
                 "brands_involved": [
-                    "Together we can make a difference for ou",
-                    "Tropicana Shopping Fiesta"
+                    "Tropicana Shopping Fiesta",
+                    "Together we can make a difference for ou"
                 ],
                 "files": [
                     {
@@ -3658,7 +3657,7 @@
                 ]
             },
             {
-                "hash": "232445bab1ab7f9720abe247c6617453cfbc80361f7ad73922714d506f52d35a",
+                "hash": "f1e3fed9eb2377d7",
                 "brands_involved": [
                     "Solar",
                     "Kivo"
@@ -3679,10 +3678,10 @@
                 ]
             },
             {
-                "hash": "3d71a48224547d9b2776406099ea9cfafd81d3ecacdecb653b1045ac45a8cfc1",
+                "hash": "7818b889199e8f0f",
                 "brands_involved": [
-                    "Mich Pro",
-                    "Aba Miracle Crusade"
+                    "Aba Miracle Crusade",
+                    "Mich Pro"
                 ],
                 "files": [
                     {
@@ -3706,7 +3705,7 @@
                 ]
             },
             {
-                "hash": "33944ad9cab6e9c97ffcaa7bc0d9c781c7ca90888ba0b523a885fd93aad62baf",
+                "hash": "ed974f6ddf3f5bdb",
                 "brands_involved": [
                     "Amadeus University",
                     "Sim Digital Center"
@@ -3727,10 +3726,10 @@
                 ]
             },
             {
-                "hash": "4dc9892f11e85ed89a390dad1dc1f4ebe0c7f86b7c4457e5d22e9bfa67cd4f67",
+                "hash": "fb2f3e309c1eb319",
                 "brands_involved": [
-                    "Tecno",
-                    "Vivo Phone"
+                    "Vivo Phone",
+                    "Tecno"
                 ],
                 "files": [
                     {
@@ -3748,10 +3747,10 @@
                 ]
             },
             {
-                "hash": "9fe7493b85a510956a5bd8aff2e8b74c9942686378e21006bbc41876f1eee016",
+                "hash": "4acdc5958684cd48",
                 "brands_involved": [
-                    "Senatorial District Office",
-                    "Word Of Faith Glory World Church"
+                    "Word Of Faith Glory World Church",
+                    "Senatorial District Office"
                 ],
                 "files": [
                     {
@@ -3775,7 +3774,7 @@
                 ]
             },
             {
-                "hash": "e942e71c033d5403cf730da66e12623d20afdef1123385e0e43e62e6eafe1b93",
+                "hash": "101a3b73b446e6a9",
                 "brands_involved": [
                     "Novel Solar",
                     "Pdp"
@@ -3796,7 +3795,7 @@
                 ]
             },
             {
-                "hash": "9488a3591ee43d882eae9dfbfefd7796d549f57a3f56c51bada6d2837b29931e",
+                "hash": "3707d7c7a349989c",
                 "brands_involved": [
                     "Lets Move Nigeria Forward",
                     "Close Up Toothpaste"
@@ -3817,10 +3816,10 @@
                 ]
             },
             {
-                "hash": "b36a0e7537bd2f62cddb975b494a9df5a1ac1a81ced4ecc886a6b2c407df7714",
+                "hash": "3c34652164c08200",
                 "brands_involved": [
-                    "Adoration City Church",
-                    "Inlandview Homes Ltd"
+                    "Inlandview Homes Ltd",
+                    "Adoration City Church"
                 ],
                 "files": [
                     {
@@ -3838,10 +3837,10 @@
                 ]
             },
             {
-                "hash": "39f1d65ca3ab19670fb0d55338336a52d2ea599bca91481be5e1f11205eba737",
+                "hash": "1d0f37316b3bf4e8",
                 "brands_involved": [
-                    "VerifyAsap",
-                    "Landnest Homes - Properties"
+                    "Landnest Homes - Properties",
+                    "VerifyAsap"
                 ],
                 "files": [
                     {
@@ -3859,7 +3858,7 @@
                 ]
             },
             {
-                "hash": "4d2366eb63c6a97522a283ac6bad33ec67c1a40a5d30f50cbf9d167a5bbe3126",
+                "hash": "2d06825b346d9a7c",
                 "brands_involved": [
                     "Maduka University College",
                     "Linked Homes"
@@ -3880,10 +3879,10 @@
                 ]
             },
             {
-                "hash": "c16a4d21eb99e7e46bc56807711dc5ef8e0360ece212b4cf12627876fa4f52b1",
+                "hash": "f0ff8f9198180c0c",
                 "brands_involved": [
-                    "Airtel",
-                    "Powell Homes And Shelters Ltd"
+                    "Powell Homes And Shelters Ltd",
+                    "Airtel"
                 ],
                 "files": [
                     {
@@ -3901,10 +3900,10 @@
                 ]
             },
             {
-                "hash": "d51b8ef0feda05d6ebc604f072c0ef81630f29ce904ef459412ed13db6b469d0",
+                "hash": "97979aff3f8f0e03",
                 "brands_involved": [
-                    "Chelsea London Dry Gin",
-                    "Aba Miracle Crusade"
+                    "Aba Miracle Crusade",
+                    "Chelsea London Dry Gin"
                 ],
                 "files": [
                     {
@@ -3922,7 +3921,7 @@
                 ]
             },
             {
-                "hash": "aa1d16ea21f523b6b5862257fde1bb8111e8deaf995e7d003c1bd3d57901f9e8",
+                "hash": "7799d9df8f1d2c1e",
                 "brands_involved": [
                     "Aba Miracle Crusade",
                     "Season of Rising Grace"
@@ -3943,10 +3942,10 @@
                 ]
             },
             {
-                "hash": "a2c76e8692de97ae79cff725a7018c0a7a8d381627983e05a28308cbd431cc3e",
+                "hash": "39158d0923c90404",
                 "brands_involved": [
-                    "Kaltani",
-                    "Aba Miracle Crusade"
+                    "Aba Miracle Crusade",
+                    "Kaltani"
                 ],
                 "files": [
                     {
@@ -3964,10 +3963,10 @@
                 ]
             },
             {
-                "hash": "2b7af6ba4c1c1afa8beea85dbcc213ed4ce551549026f71fc2302cbfab26d876",
+                "hash": "f9f7070fce0f0f2f",
                 "brands_involved": [
-                    "Born to Win",
-                    "Overcomers"
+                    "Overcomers",
+                    "Born to Win"
                 ],
                 "files": [
                     {
@@ -3985,10 +3984,10 @@
                 ]
             },
             {
-                "hash": "f40ae47b175d92d9ef41d469d71e904fd95d941c059e1b90e2b30df511bb99cc",
+                "hash": "f1fe3e34333e8fcc",
                 "brands_involved": [
-                    "Cherubim and Seraphim Church",
-                    "Close this Grave"
+                    "Close this Grave",
+                    "Cherubim and Seraphim Church"
                 ],
                 "files": [
                     {
@@ -4006,10 +4005,10 @@
                 ]
             },
             {
-                "hash": "52f283cc35b1764ca1b804682d55ba2c51543b76faaf054bb2d5fa58d9fd9f8d",
+                "hash": "f0216677dd5c5d4e",
                 "brands_involved": [
-                    "We want to meet Jesus",
-                    "Nobles International Secondary School"
+                    "Nobles International Secondary School",
+                    "We want to meet Jesus"
                 ],
                 "files": [
                     {
@@ -4027,7 +4026,7 @@
                 ]
             },
             {
-                "hash": "54c8cc92e67d88d37f92fd5f9e5a5d6eeff68665c02c46ee5b6dcfb6cf227020",
+                "hash": "d4d362a0f060303",
                 "brands_involved": [
                     "Close Up Toothpaste",
                     "Daca"
@@ -4048,7 +4047,7 @@
                 ]
             },
             {
-                "hash": "5dd73653394df9823e1506f20a893eb0ef81846361bdf6559a6599118022dc92",
+                "hash": "b8dd7937aeca7a3e",
                 "brands_involved": [
                     "Elshaddai",
                     "Overcomers"
@@ -4069,7 +4068,7 @@
                 ]
             },
             {
-                "hash": "99b282d9db251e3bd0f9e6c70a65bfed8af1b1c12f62b1c9ab5e2aebd2e25758",
+                "hash": "db630b0f0f8d0f0f",
                 "brands_involved": [
                     "Greatest Love",
                     "House on the Rock"
@@ -4090,10 +4089,10 @@
                 ]
             },
             {
-                "hash": "c893f3c7b15a6791643e828e180edb5343253421bf72cc417338e594c00b4b54",
+                "hash": "103129b0b0c0513",
                 "brands_involved": [
-                    "Undeniable Testimonies",
-                    "FES"
+                    "FES",
+                    "Undeniable Testimonies"
                 ],
                 "files": [
                     {
@@ -4111,11 +4110,11 @@
                 ]
             },
             {
-                "hash": "f26c88d346ce6249e18ef9997ba895f3563a0e36f3874979a77d4ccce1a37689",
+                "hash": "3e3e32535f60cd17",
                 "brands_involved": [
-                    "Oxbridge Academy",
+                    "Buckingham College School",
                     "Kings World Ministries",
-                    "Buckingham College School"
+                    "Oxbridge Academy"
                 ],
                 "files": [
                     {
@@ -4139,10 +4138,10 @@
                 ]
             },
             {
-                "hash": "5cd14ae387ecebc93dcbfa76bb1de7120930dd1acecf5a2860fc3f4a9e5851ce",
+                "hash": "e48807dd360b0c06",
                 "brands_involved": [
-                    "Mega White",
-                    "Mega 25"
+                    "Mega 25",
+                    "Mega White"
                 ],
                 "files": [
                     {
@@ -4160,10 +4159,10 @@
                 ]
             },
             {
-                "hash": "784f0b1362a1babd875298a11e6fe1229bfe599d6bf05a3f0a85cbd320dd1683",
+                "hash": "b06131207c38303",
                 "brands_involved": [
-                    "Solid Foundation",
-                    "Join Prophet Seer 1"
+                    "Join Prophet Seer 1",
+                    "Solid Foundation"
                 ],
                 "files": [
                     {
@@ -4181,10 +4180,10 @@
                 ]
             },
             {
-                "hash": "1be7afaea6e564c69ae8ea4de18c5d195dc96de7583e7704192627cd776789db",
+                "hash": "d64766d3a767c3c9",
                 "brands_involved": [
-                    "Solid Foundation",
-                    "Wisdom And Knowledge School"
+                    "Wisdom And Knowledge School",
+                    "Solid Foundation"
                 ],
                 "files": [
                     {
@@ -4202,7 +4201,7 @@
                 ]
             },
             {
-                "hash": "f922e4d00d151d8e74c400a1867a5418ad7b8a6a6fa79621d50d7131d5f8e5a5",
+                "hash": "8c86961936630303",
                 "brands_involved": [
                     "Prime British College",
                     "He leads Me"
@@ -4223,7 +4222,7 @@
                 ]
             },
             {
-                "hash": "a173f4ec0493d8e252c3980dab4d0c2332cf85db00cc17f26ca9419317f89c9d",
+                "hash": "8c0297cf1f9d1f7f",
                 "brands_involved": [
                     "Chelsea London Dry Gin",
                     "Nsppd"
@@ -4244,10 +4243,10 @@
                 ]
             },
             {
-                "hash": "f1f3a54146d28078d36638aa6d90d3e18f04e28dda3d448d82187bf47c9bedfa",
+                "hash": "373729bc24f49209",
                 "brands_involved": [
-                    "The Redeemed Evangelical Mission",
-                    "Edubase International School"
+                    "Edubase International School",
+                    "The Redeemed Evangelical Mission"
                 ],
                 "files": [
                     {
@@ -4265,7 +4264,7 @@
                 ]
             },
             {
-                "hash": "ecf7d69b7bff0d6c9936bf3e9fca95207c73cfa65731caaac72423252a471f80",
+                "hash": "33d22c0e5b618100",
                 "brands_involved": [
                     "Truecaller",
                     "Time Is Short Gospel Church"
@@ -4286,10 +4285,10 @@
                 ]
             },
             {
-                "hash": "9bc69df7e09a3d164641871d1aadef455a7adbf09a1f22b36927fcefe7b99c94",
+                "hash": "c51a733633190c33",
                 "brands_involved": [
-                    "Jubilee",
-                    "Wisdom And Knowledge School"
+                    "Wisdom And Knowledge School",
+                    "Jubilee"
                 ],
                 "files": [
                     {
@@ -4307,10 +4306,10 @@
                 ]
             },
             {
-                "hash": "f5b6d04c6de87fb02a2bad246678ef4180b26e18b174cf467c2aca6cdd69fad5",
+                "hash": "12201d9f860e4e8d",
                 "brands_involved": [
-                    "British Kiddies Montessori",
-                    "Maduka University College"
+                    "Maduka University College",
+                    "British Kiddies Montessori"
                 ],
                 "files": [
                     {
@@ -4328,10 +4327,10 @@
                 ]
             },
             {
-                "hash": "d1f9364b8abb903e2ee52184d18a5c691a05b83d27ee3ea62caa70480b507c36",
+                "hash": "fcd4d9e9c3739393",
                 "brands_involved": [
-                    "Collins America Academy",
                     "Supreme Reagan School",
+                    "Collins America Academy",
                     "Henzy Royal Intl School"
                 ],
                 "files": [
@@ -4356,7 +4355,7 @@
                 ]
             },
             {
-                "hash": "31db97567f41b79564bf8b06c5fad270aee535fb2f161796d2829fc9743037a3",
+                "hash": "ef9fbefcfffffefe",
                 "brands_involved": [
                     "Trade Crypto for Naira",
                     "Diovinic International Academy"
@@ -4377,7 +4376,7 @@
                 ]
             },
             {
-                "hash": "3bbcd19d2ae7f96ca0d0bdcf85ce88692b3df43629582438c69f7d68e9c462a6",
+                "hash": "53b234f9301c1",
                 "brands_involved": [
                     "Sonia Tomato Mix",
                     "Edubase International School"
@@ -4398,7 +4397,7 @@
                 ]
             },
             {
-                "hash": "737d069b581f98c39e7e22b085ab5fb5fdf14940cb1b126655cd4f9833e55262",
+                "hash": "130cec9a1730f0e8",
                 "brands_involved": [
                     "Keystone British School",
                     "White Label Schools"
@@ -4419,10 +4418,10 @@
                 ]
             },
             {
-                "hash": "b515fb5e92e9a9b9824d194780fabcd8d4846f57cb2df94a156420e8a266a255",
+                "hash": "b033dbfa28a6b3d0",
                 "brands_involved": [
-                    "Keystone British Schools",
-                    "White Label Schools"
+                    "White Label Schools",
+                    "Keystone British Schools"
                 ],
                 "files": [
                     {
@@ -4440,10 +4439,10 @@
                 ]
             },
             {
-                "hash": "34698b0e0bf5ce341dfec86f38077ea6f780407720045b50b03abb347b4f4c1f",
+                "hash": "1c236f36329327e3",
                 "brands_involved": [
-                    "Uma Ukpai School of Theology",
-                    "Sonia Tomato Mix"
+                    "Sonia Tomato Mix",
+                    "Uma Ukpai School of Theology"
                 ],
                 "files": [
                     {
@@ -4461,10 +4460,10 @@
                 ]
             },
             {
-                "hash": "9ca26c648291d9862dcc0f7a93be8f79841ed68fb692743891b0de657ac87a48",
+                "hash": "60f0e34b07830000",
                 "brands_involved": [
-                    "Dangote Salt",
-                    "Akbar"
+                    "Akbar",
+                    "Dangote Salt"
                 ],
                 "files": [
                     {
@@ -4482,10 +4481,10 @@
                 ]
             },
             {
-                "hash": "e940dae8aa36454161087155f86a66084b5226cba3c702a3cf59c6a651c02379",
+                "hash": "12723e33b5e4c6e",
                 "brands_involved": [
-                    "Terra Cube",
-                    "FES"
+                    "FES",
+                    "Terra Cube"
                 ],
                 "files": [
                     {
@@ -4503,10 +4502,10 @@
                 ]
             },
             {
-                "hash": "2429be77164fee7e9b47b3fa5da5e1025b488191a5ecec496943e7b8f36a0fc9",
+                "hash": "f3fedbd3237bd1f1",
                 "brands_involved": [
-                    "Knorr Cube",
-                    "Streams Premium Water"
+                    "Streams Premium Water",
+                    "Knorr Cube"
                 ],
                 "files": [
                     {
@@ -4524,7 +4523,7 @@
                 ]
             },
             {
-                "hash": "e23b14826cf0d30c21e7f9a8fc7613e8d892fc74844482ca67da974b9b642d3e",
+                "hash": "3f291b0f89888c04",
                 "brands_involved": [
                     "Honey Tone",
                     "Belinyonce"
@@ -4545,7 +4544,7 @@
                 ]
             },
             {
-                "hash": "0647517a186d35ee992850ae4b652d49be4ab5e2a2d88c328f85f4ba68f26d69",
+                "hash": "10000391510200c0",
                 "brands_involved": [
                     "Toothpaste Herbal",
                     "Beautiful glowing skin"
@@ -4566,7 +4565,7 @@
                 ]
             },
             {
-                "hash": "e1aec2a297fdde0e46d6aee1c77f51230f2e9a52abcab37933a8b263e6696b13",
+                "hash": "c0c0a0e8cccc2ca4",
                 "brands_involved": [
                     "Africell",
                     "Sako Electronic"
@@ -4587,10 +4586,10 @@
                 ]
             },
             {
-                "hash": "e92a2180569944bab8706569b11cb637fb52ec26b0a461b334a6f51c1249d548",
+                "hash": "4062705212182e13",
                 "brands_involved": [
-                    "Solar",
-                    "Felicity Solar"
+                    "Felicity Solar",
+                    "Solar"
                 ],
                 "files": [
                     {
@@ -4608,7 +4607,7 @@
                 ]
             },
             {
-                "hash": "00e3908edbdfd0e526a37a8ff3f10c01f87e7baba589cae8c7c2b703e727e428",
+                "hash": "f0f0f1e1e3d1f1d",
                 "brands_involved": [
                     "Lithium Battery Solar Generator",
                     "Kartel Solar"
@@ -4629,10 +4628,10 @@
                 ]
             },
             {
-                "hash": "f3b39deaaa7aa2e792dcea2bb3170e36075359e6d612dabc165bfd425ad1d60b",
+                "hash": "77ccd8dc58d3692",
                 "brands_involved": [
-                    "Chelsea London Dry Gin",
-                    "Squadron Dark Rum"
+                    "Squadron Dark Rum",
+                    "Chelsea London Dry Gin"
                 ],
                 "files": [
                     {
@@ -4650,7 +4649,7 @@
                 ]
             },
             {
-                "hash": "ec4411d145f9a9c20e87e325437b088139448647f2caeba52543a8188a9d2fff",
+                "hash": "ab1b5f3b078370c0",
                 "brands_involved": [
                     "Commodore Aromatic Schnapps",
                     "Veleta"
@@ -4671,7 +4670,7 @@
                 ]
             },
             {
-                "hash": "11cc636fd30d172a4745ca75fce09d2549f8d2d4fe54430ac71ca9fb522a5a54",
+                "hash": "1409085b5fcf474",
                 "brands_involved": [
                     "Mambilla Tea",
                     "Water"
