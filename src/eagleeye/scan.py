@@ -302,6 +302,7 @@ def generate_business_insights(records: List[ImageRecord]) -> Dict:
                             "path": r.full_path,
                             "company": r.company,  # Included for fuller context
                             "brand": r.brand,
+                            "region": r.region,
                             "auditor": r.field_auditor,
                         }
                         for r in data["records"]
