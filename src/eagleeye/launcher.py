@@ -5,24 +5,23 @@ import time
 import tkinter as tk
 from tkinter import filedialog, messagebox, scrolledtext
 
-# --- 2. ARCHITECTURE: MODEL IMPORT ---
+# --- IMPORT MODEL ---
 try:
     from src.eagleeye import scan
 except ImportError as e:
-    messagebox.showerror(
-        "Configuration Error",
-        f"Could not import the scanner module.\n\nPython Error: {e}\n\nPlease ensure 'scan.py' is inside 'src/eagleeye/' and that 'launcher.py' is in the root folder.",
-    )
-    sys.exit(1)
+    try:
+        import scan
+    except ImportError:
+        messagebox.showerror("Error", f"Could not import scan module.\n{e}")
+        sys.exit(1)
 
-# --- 1. ARCHITECTURE: PATH FIX ---
+# --- PATH FIX ---
 current_dir = os.path.dirname(os.path.abspath(__file__))
 if current_dir not in sys.path:
     sys.path.append(current_dir)
-# ---------------------------------
 
 
-# --- 3. ARCHITECTURE: THREAD-SAFE LOGGING ---
+# --- LOGGING ---
 class TextRedirector:
     def __init__(self, widget, tag="stdout"):
         self.widget = widget
@@ -41,15 +40,19 @@ class TextRedirector:
         pass
 
 
-# --- 4. ARCHITECTURE: CONTROLLER & VIEW ---
+# --- GUI CLASS ---
 class EagleEyeLauncher:
     def __init__(self, root):
         self.root = root
-        self.root.title("EagleEye Scanner")
-        self.root.geometry("750x600")
+        self.root.title("EagleEye Scanner v2.1")
+        self.root.geometry("1000x750")  # Made wider to fit the Category column
 
         self.target_path = tk.StringVar()
         self.is_scanning = False
+
+        # --- NEW SIMPLIFIED VARIABLES ---
+        self.check_duplicates = tk.BooleanVar(value=True)  # Default ON
+        self.check_quality = tk.BooleanVar(value=False)  # Default OFF
 
         self._setup_ui()
 
@@ -59,26 +62,51 @@ class EagleEyeLauncher:
         header_frame.pack(fill=tk.X)
         tk.Label(
             header_frame,
-            text="EagleEye Duplicate Detector",
+            text="EagleEye Audit Verification",
             font=("Segoe UI", 16, "bold"),
             bg="#f0f0f0",
         ).pack()
 
-        # Configuration
-        control_frame = tk.LabelFrame(self.root, text="Configuration", padx=15, pady=15)
+        # 1. Configuration
+        control_frame = tk.LabelFrame(
+            self.root, text="1. Configuration", padx=15, pady=15
+        )
         control_frame.pack(fill=tk.X, padx=15, pady=10)
 
         tk.Label(control_frame, text="Target Folder:").grid(row=0, column=0, sticky="w")
-
         self.lbl_path = tk.Entry(
             control_frame, textvariable=self.target_path, width=50, state="readonly"
         )
         self.lbl_path.grid(row=0, column=1, padx=10, sticky="ew")
-
         self.btn_browse = tk.Button(
             control_frame, text="Browse...", command=self.select_folder
         )
         self.btn_browse.grid(row=0, column=2)
+        control_frame.columnconfigure(1, weight=1)
+
+        # 2. Scan Options (Simplified)
+        options_frame = tk.LabelFrame(
+            self.root, text="2. Scan Options", padx=15, pady=15
+        )
+        options_frame.pack(fill=tk.X, padx=15, pady=5)
+
+        # OPTION A: Duplicates
+        chk_dupe = tk.Checkbutton(
+            options_frame,
+            text="Scan for Duplicates (Cross-Brand & Re-use)",
+            variable=self.check_duplicates,
+            font=("Segoe UI", 10),
+        )
+        chk_dupe.grid(row=0, column=0, sticky="w", padx=20)
+
+        # OPTION B: Quality
+        chk_qual = tk.Checkbutton(
+            options_frame,
+            text="Analyze Image Quality (Blur, Lighting, Resolution)",
+            variable=self.check_quality,
+            font=("Segoe UI", 10),
+        )
+        chk_qual.grid(row=0, column=1, sticky="w", padx=20)
 
         # Action Button
         self.btn_start = tk.Button(
@@ -90,20 +118,17 @@ class EagleEyeLauncher:
             font=("Segoe UI", 12, "bold"),
             height=2,
         )
-        self.btn_start.pack(fill=tk.X, padx=15, pady=5)
+        self.btn_start.pack(fill=tk.X, padx=15, pady=15)
 
-        # Logging
+        # Logs
         log_frame = tk.LabelFrame(self.root, text="Live Progress Log", padx=5, pady=5)
         log_frame.pack(fill=tk.BOTH, expand=True, padx=15, pady=(0, 15))
-
         self.log_text = scrolledtext.ScrolledText(
             log_frame, state="disabled", font=("Consolas", 9)
         )
         self.log_text.pack(fill=tk.BOTH, expand=True)
-
         sys.stdout = TextRedirector(self.log_text)
         sys.stderr = TextRedirector(self.log_text)
-        control_frame.columnconfigure(1, weight=1)
 
     def select_folder(self):
         folder = filedialog.askdirectory()
@@ -117,7 +142,6 @@ class EagleEyeLauncher:
                 "Input Required", "Please select a target folder first."
             )
             return
-
         if not os.path.isdir(path):
             messagebox.showerror("Error", "Selected path is not a valid directory.")
             return
@@ -127,209 +151,229 @@ class EagleEyeLauncher:
         )
         self.btn_browse.config(state="disabled")
         self.is_scanning = True
-
         self.log_text.configure(state="normal")
         self.log_text.delete(1.0, tk.END)
         self.log_text.configure(state="disabled")
 
-        threading.Thread(target=self.run_scan, args=(path,), daemon=True).start()
+        # Config Dictionary
+        scan_options = {
+            "check_duplicates": self.check_duplicates.get(),
+            "check_quality": self.check_quality.get(),
+        }
 
-    def run_scan(self, target_path):
+        threading.Thread(
+            target=self.run_scan, args=(path, scan_options), daemon=True
+        ).start()
+
+    def run_scan(self, target_path, scan_options):
         try:
             print(f"Initializing scan for: {target_path}")
-            start_time = time.time()
+            print(
+                f"Modes: Duplicates={'ON' if scan_options['check_duplicates'] else 'OFF'} | Quality={'ON' if scan_options['check_quality'] else 'OFF'}"
+            )
 
-            # 1. RUN MODEL logic
-            records, skipped_files = scan.scan_directory(target_path)
+            start_time = time.time()
+            records, skipped_files = scan.scan_directory(target_path, scan_options)
 
             print(f"\nScan complete. Found {len(records)} valid images.")
             print("Generating business insights...")
             insights = scan.generate_business_insights(records)
-
             duration = time.time() - start_time
 
-            # --- GENERATE HTML REPORT ---
+            # --- HTML REPORT GENERATION ---
             print("Formatting HTML report...")
 
-            # Helper for Auditor Table
+            # 1. Auditor Table Helper
             def create_auditor_rows(stats):
-                rows = ""
                 if not stats:
                     return "<tr><td colspan='4'>No auditor data found.</td></tr>"
+                rows = ""
                 for auditor, data in stats.items():
-                    note = (
-                        "<span style='color:green; font-weight:bold;'>✅ Clean</span>"
-                    )
-                    if data["total_uploads"] > data["unique_images"]:
-                        dupes = data["total_uploads"] - data["unique_images"]
-                        note = f"<span style='color:orange; font-weight:bold;'>⚠️ {dupes} duplicates</span>"
+                    # If we didn't scan duplicates, we can't show efficiency
+                    if data["unique_images"] == "N/A":
+                        note = (
+                            "<span style='color:#777;'>Duplicate Scan Disabled</span>"
+                        )
+                        unique_display = "-"
+                    else:
+                        unique_display = data["unique_images"]
+                        if data["total_uploads"] > data["unique_images"]:
+                            dupes = data["total_uploads"] - data["unique_images"]
+                            note = f"<span style='color:orange; font-weight:bold;'>⚠️ {dupes} duplicates</span>"
+                        else:
+                            note = "<span style='color:green; font-weight:bold;'>✅ Clean</span>"
 
-                    rows += f"""
-                    <tr>
-                        <td>{auditor}</td>
-                        <td>{data["total_uploads"]}</td>
-                        <td>{data["unique_images"]}</td>
-                        <td>{note}</td>
-                    </tr>
-                    """
+                    rows += f"<tr><td>{auditor}</td><td>{data['total_uploads']}</td><td>{unique_display}</td><td>{note}</td></tr>"
                 return rows
 
-            # --- UPDATED CONFLICT TABLE (No '#' symbol) ---
+            # 2. Conflict Table Helper (Duplicates)
             def create_conflict_rows(conflicts):
+                if not scan_options["check_duplicates"]:
+                    return "<tr><td colspan='7' style='text-align:center; color:#777;'>Duplicate scanning was disabled for this run.</td></tr>"
                 if not conflicts:
-                    return "<tr><td colspan='6' style='text-align:center; color:green;'>✅ No cross-brand conflicts found. Excellent!</td></tr>"
+                    return "<tr><td colspan='7' style='text-align:center; color:green;'>✅ No cross-brand conflicts found.</td></tr>"
 
                 rows = ""
                 group_id = 1
-
                 for conflict in conflicts:
                     for index, f in enumerate(conflict["files"]):
-                        # LOGIC: Only show "1." on the first row. Leave others blank.
-                        # We removed the '#' so it looks like a standard list.
-                        if index == 0:
-                            number_display = f"<strong>{group_id}.</strong>"
-                        else:
-                            number_display = ""
-
-                        filename = os.path.basename(f["path"])
-
-                        # Region Fallback
-                        region_display = f.get("region", "N/A")
-                        if region_display == "N/A":
-                            try:
-                                parts = f["path"].split(os.sep)
-                                if len(parts) > 3:
-                                    region_display = parts[-3]
-                            except Exception:
-                                pass
+                        number_display = (
+                            f"<strong>{group_id}.</strong>" if index == 0 else ""
+                        )
+                        quality_note = ""
+                        if "quality_flags" in f and f["quality_flags"]:
+                            issues = ", ".join(f["quality_flags"])
+                            quality_note = (
+                                f"<br><span class='badge-quality'>⚠️ {issues}</span>"
+                            )
 
                         rows += f"""
                         <tr class="group-{group_id % 2}">
-                            <td style="vertical-align: top; color:#2c3e50;">{number_display}</td>
-                            <td>{f.get("company", "N/A")}</td>
+                            <td style="vertical-align: top;">{number_display}</td>
+                            <td>{f.get("category", "N/A")}</td> <td>{f.get("company", "N/A")}</td>
                             <td><span class="tag">{f.get("brand", "N/A")}</span></td>
-                            <td>{region_display}</td>
+                            <td>{f.get("region", "N/A")}</td>
                             <td>{f.get("auditor", "N/A")}</td>
-                            <td class="filename" title="{f["path"]}">{filename}</td>
+                            <td class="filename" title="{f["path"]}">{os.path.basename(f["path"])} {quality_note}</td>
                         </tr>
                         """
-
-                    # Add divider between groups
-                    rows += "<tr><td colspan='6' class='divider'></td></tr>"
+                    rows += "<tr><td colspan='7' class='divider'></td></tr>"
                     group_id += 1
-
                 return rows
 
-            # CSS Styling
+            # 3. Quality Table Helper (Issues)
+            def create_quality_rows(all_records):
+                if not scan_options["check_quality"]:
+                    return ""
+
+                bad_images = [
+                    r
+                    for r in all_records
+                    if r.quality_metrics and r.quality_metrics.get("quality_issues")
+                ]
+                if not bad_images:
+                    return ""
+
+                rows = """
+                <h2>📷 Quality Control Flags</h2>
+                <p>Images flagged as potentially unusable. Location details included.</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 10%">Category</th> <th style="width: 10%">Company</th>
+                            <th style="width: 10%">Brand</th>
+                            <th style="width: 10%">Region</th>
+                            <th style="width: 15%">Auditor</th>
+                            <th style="width: 25%">Image File</th>
+                            <th>Quality Issue</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                """
+                for r in bad_images:
+                    issues_html = ""
+                    for issue in r.quality_metrics["quality_issues"]:
+                        bg, txt, brd = "#ffe6e6", "#c0392b", "#ffcccc"
+                        if "Very" in issue or "Too" in issue:
+                            bg, txt, brd = "#fff0e6", "#d35400", "#fadbd8"
+                        issues_html += f'<span style="background:{bg}; color:{txt}; padding:3px 8px; border-radius:10px; font-weight:bold; font-size:0.8em; margin-right:4px; border:1px solid {brd}; white-space:nowrap; display:inline-block; margin-bottom:2px;">{issue}</span>'
+
+                    rows += f"""
+                    <tr>
+                        <td>{r.category or "N/A"}</td> <td>{r.company or "N/A"}</td>
+                        <td>{r.brand or "N/A"}</td>
+                        <td>{r.region or "N/A"}</td>
+                        <td>{r.field_auditor or "N/A"}</td>
+                        <td class="filename" title="{r.full_path}">{r.filename}</td>
+                        <td>{issues_html}</td>
+                    </tr>
+                    """
+                rows += "</tbody></table>"
+                return rows
+
+            # CSS & HTML Template
             css = """
             <style>
-                body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 20px; background-color: #f4f4f9; color: #333; }
-                .container { max-width: 1200px; margin: 0 auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+                body { font-family: 'Segoe UI', sans-serif; margin: 20px; background: #f4f4f9; color: #333; }
+                .container { max-width: 1400px; margin: 0 auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
                 h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
-                h2 { color: #34495e; margin-top: 30px; }
+                h2 { color: #34495e; margin-top: 30px; border-left: 5px solid #e74c3c; padding-left: 10px; }
                 .meta { background: #e8f4f8; padding: 15px; border-radius: 5px; margin-bottom: 20px; border-left: 5px solid #3498db; }
-
                 table { width: 100%; border-collapse: collapse; margin-top: 10px; table-layout: fixed; }
                 th, td { padding: 12px 10px; text-align: left; border-bottom: 1px solid #eee; word-wrap: break-word; }
                 th { background-color: #2c3e50; color: white; position: sticky; top: 0; }
-
-                /* Zebra Striping by Group */
                 .divider { background-color: #ccc; height: 2px; padding: 0 !important; }
                 .group-1 { background-color: #ffffff; }
                 .group-0 { background-color: #f8fbff; }
-
-                .tag { background-color: #e1ecf4; color: #39739d; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; border: 1px solid #e1ecf4; }
+                .tag { background-color: #e1ecf4; color: #39739d; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
                 .filename { font-family: 'Consolas', monospace; font-size: 0.9em; color: #d35400; }
-
                 .footer { margin-top: 40px; font-size: 0.8em; text-align: center; color: #777; border-top: 1px solid #eee; padding-top: 20px;}
+                .badge-quality { background-color: #ffe6e6; color: #c0392b; padding: 2px 6px; border-radius: 4px; font-size: 0.8em; border: 1px solid #ffcccc; display: inline-block; margin-top: 4px;}
             </style>
             """
 
             html_content = f"""
             <!DOCTYPE html>
             <html>
-            <head>
-                <title>EagleEye Scan Report</title>
-                {css}
-            </head>
+            <head><title>EagleEye Report</title>{css}</head>
             <body>
                 <div class="container">
-                    <h1>🦅 EagleEye Scan Report</h1>
-
+                    <h1>🦅 EagleEye Audit Report</h1>
                     <div class="meta">
                         <strong>Date:</strong> {time.strftime("%Y-%m-%d %H:%M:%S")}<br>
-                        <strong>Target Folder:</strong> {target_path}<br>
-                        <strong>Execution Time:</strong> {round(duration, 2)} seconds<br>
-                        <strong>Total Images Scanned:</strong> {len(records)}
+                        <strong>Target:</strong> {target_path}<br>
+                        <strong>Time:</strong> {round(duration, 2)}s |
+                        <strong>Images:</strong> {len(records)}<br>
+                        <strong>Modes:</strong> Duplicates: {"ON" if scan_options["check_duplicates"] else "OFF"}, Quality: {"ON" if scan_options["check_quality"] else "OFF"}
                     </div>
 
                     <h2>👥 Auditor Performance</h2>
                     <table>
-                        <thead>
-                            <tr>
-                                <th>Auditor Name</th>
-                                <th>Total Uploads</th>
-                                <th>Unique Images</th>
-                                <th>Efficiency Note</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            {create_auditor_rows(insights["auditor_stats"])}
-                        </tbody>
+                        <thead><tr><th>Auditor</th><th>Uploads</th><th>Unique</th><th>Note</th></tr></thead>
+                        <tbody>{create_auditor_rows(insights["auditor_stats"])}</tbody>
                     </table>
 
-                    <h2>⚠️ Cross-Brand Conflict Details</h2>
-                    <p>Images found in multiple brand folders simultaneously.</p>
+                    {create_quality_rows(records)}
+
+                    <h2>⚠️ Cross-Brand Conflicts</h2>
                     <table>
-                        <thead>
-                            <tr>
-                                <th style="width: 50px;">NO.</th>
-                                <th style="width: 15%;">Company</th>
-                                <th style="width: 15%;">Brand</th>
-                                <th style="width: 15%;">Region</th>
-                                <th style="width: 20%;">Auditor</th>
-                                <th>Image File</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            {create_conflict_rows(insights["cross_brand_duplicates"])}
-                        </tbody>
+                        <thead><tr>
+                            <th style="width:50px">No.</th>
+                            <th style="width:10%">Category</th> <th style="width:12%">Company</th>
+                            <th style="width:12%">Brand</th>
+                            <th style="width:10%">Region</th>
+                            <th style="width:15%">Auditor</th>
+                            <th>File</th>
+                        </tr></thead>
+                        <tbody>{create_conflict_rows(insights["cross_brand_duplicates"])}</tbody>
                     </table>
 
-                    <div class="footer">
-                        Generated by EagleEye Scanner | Automated Duplicate Detection Tool
-                    </div>
+                    <div class="footer">Generated by EagleEye Scanner</div>
                 </div>
             </body>
             </html>
             """
 
-            # --- SAVE REPORT ---
-            downloads_path = os.path.join(os.path.expanduser("~"), "Downloads")
+            # Save
             filename = f"EagleEye_Report_{int(time.time())}.html"
-            output_path = os.path.join(downloads_path, filename)
-
+            output_path = os.path.join(os.path.expanduser("~"), "Downloads", filename)
             with open(output_path, "w", encoding="utf-8") as f:
                 f.write(html_content)
 
-            print("\nSUCCESS! HTML Report saved to Downloads.")
+            print("\nSUCCESS! Report saved.")
             self.root.after(
                 0,
                 lambda: messagebox.showinfo(
-                    "Scan Complete",
-                    f"Successfully processed {len(records)} images.\n\nHTML Report saved to Downloads:\n{filename}",
+                    "Done", f"Scan Complete.\nReport: {filename}"
                 ),
             )
 
         except Exception as e:
-            print(f"\nCRITICAL ERROR: {e}")
-            self.root.after(
-                0,
-                lambda error=e: messagebox.showerror(
-                    "Error", f"An error occurred:\n{error}"
-                ),
-            )
+            print(f"Error: {e}")
+            import traceback
 
+            traceback.print_exc()
+            self.root.after(0, lambda err=e: messagebox.showerror("Error", str(err)))
         finally:
             self.root.after(0, self.reset_ui)
 
